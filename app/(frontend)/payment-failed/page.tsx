@@ -11,8 +11,8 @@ export async function generateMetadata(): Promise<Metadata> {
     title: "Payment Failed | Donify",
     description: "Your transaction could not be processed. Please try again.",
     robots: {
-      index: true,
-      follow: true,
+      index: false,
+      follow: false,
     },
     openGraph: {
       type: "website",

@@ -44,8 +44,8 @@ export async function generateMetadata(): Promise<Metadata> {
     description: data?.MetaDescriptions || "",
     keywords: data?.MetaKeywords || "",
     robots: {
-      index: true,
-      follow: true,
+      index: false,
+      follow: false,
     },
     openGraph: {
       type: "website",

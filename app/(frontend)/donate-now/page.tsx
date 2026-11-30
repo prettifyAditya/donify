@@ -50,8 +50,8 @@ export async function generateMetadata(): Promise<Metadata> {
     description: data?.MetaDescriptions || "",
     keywords: data?.MetaKeywords || "",
     robots: {
-      index: true,
-      follow: true,
+      index: false,
+      follow: false,
     },
     openGraph: {
       type: "website",
@@ -83,10 +83,17 @@ export async function generateMetadata(): Promise<Metadata> {
   };
 }
 
-export default async function DonateNowPage() {  
-    const id =  "0";
-    const name = "Find Fundraisers";
-    const image = "/assets/images/Fundraisers-Page/product-listing-banner.png";
-    const description = "";
-  return <FundraiserListingPage id={id} name={name} image={image} description={description} />;
+export default async function DonateNowPage() {
+  const id = "0";
+  const name = "Find Fundraisers";
+  const image = "/assets/images/Fundraisers-Page/product-listing-banner.png";
+  const description = "";
+  return (
+    <FundraiserListingPage
+      id={id}
+      name={name}
+      image={image}
+      description={description}
+    />
+  );
 }
