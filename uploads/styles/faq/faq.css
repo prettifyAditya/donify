@@ -1,0 +1,49 @@
+@keyframes shine {
+  from {
+    opacity: 0;
+    left: 0%;
+  }
+  50% {
+    opacity: 1;
+  }
+  to {
+    opacity: 0;
+    left: 100%;
+  }
+}
+.faq-banner {
+  margin-top: var(--headerheight);
+  background: #F8ECE6;
+  padding: 100px 0 50px 0;
+  text-align: center;
+}
+@media only screen and (max-width: 540px) {
+  .faq-banner {
+    padding: 60px 0;
+  }
+}
+.faq-banner h1 {
+  font-weight: 700;
+  font-size: 32px;
+  line-height: 1.1;
+  color: var(--secondary);
+}
+.faq-banner p {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.2;
+  text-align: center;
+  max-width: 427px;
+  margin: 15px auto 0;
+}
+@media only screen and (max-width: 540px) {
+  .faq-banner p {
+    max-width: 80%;
+  }
+}
+
+.faq-secA {
+  padding: 50px 0;
+  max-width: 800px;
+  margin: auto;
+}/*# sourceMappingURL=faq.css.map */

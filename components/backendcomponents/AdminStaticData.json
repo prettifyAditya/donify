@@ -1,0 +1,281 @@
+{
+  "Menu": {
+    "items": [
+      {
+        "PageID": 1,
+        "title": "Home",
+        "icon": "<svg xmlns='http://www.w3.org/2000/svg' xmlnsXlink='http://www.w3.org/1999/xlink' aria-hidden='true' role='img' className='iconify iconify--eva' width='24' height='24' preserveAspectRatio='xMidYMid meet' viewBox='0 0 24 24' data-icon='eva:home-outline'><path fill='currentColor' d='M20.42 10.18L12.71 2.3a1 1 0 0 0-1.42 0l-7.71 7.89A2 2 0 0 0 3 11.62V20a2 2 0 0 0 1.89 2h14.22A2 2 0 0 0 21 20v-8.38a2.07 2.07 0 0 0-.58-1.44M10 20v-6h4v6Zm9 0h-3v-7a1 1 0 0 0-1-1H9a1 1 0 0 0-1 1v7H5v-8.42l7-7.15l7 7.19Z'></path></svg>",
+        "url": "/donify-admin/dashboard",
+        "addurl": "",
+        "Show": "1"
+      },
+      {
+        "PageID": 2,
+        "title": "Manage User",
+        "icon": "<svg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'> <path d='M0 0h24v24H0z' fill='none' /> <path fill='none' stroke='currentColor' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M8 7a4 4 0 1 0 8 0a4 4 0 0 0-8 0M6 21v-2a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v2' /> </svg>",
+        "url": "/donify-admin/manage-user",
+        "addurl": "/donify-admin/addupd-user",
+        "Show": "1"
+      },
+      {
+        "PageID": 3,
+        "title": "Donate Monthly",
+        "icon": "<svg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'><path d='M0 0h24v24H0z' fill='none' /><g fill='none'><path stroke='currentColor' stroke-width='1.5' d='M2 12c0-3.771 0-5.657 1.172-6.828S6.229 4 10 4h4c3.771 0 5.657 0 6.828 1.172S22 8.229 22 12v2c0 3.771 0 5.657-1.172 6.828S17.771 22 14 22h-4c-3.771 0-5.657 0-6.828-1.172S2 17.771 2 14z' /><path stroke='currentColor' stroke-linecap='round' stroke-width='1.5' d='M7 4V2.5M17 4V2.5M2.5 9h19' /><path fill='currentColor' d='M18 17a1 1 0 1 1-2 0a1 1 0 0 1 2 0m0-4a1 1 0 1 1-2 0a1 1 0 0 1 2 0m-5 4a1 1 0 1 1-2 0a1 1 0 0 1 2 0m0-4a1 1 0 1 1-2 0a1 1 0 0 1 2 0m-5 4a1 1 0 1 1-2 0a1 1 0 0 1 2 0m0-4a1 1 0 1 1-2 0a1 1 0 0 1 2 0' /></g></svg>",
+        "url": "/donify-admin/manage-donate-monthly",
+        "addurl": "/donify-admin/addupd-donate-monthly",
+        "Show": "1"
+      },
+      {
+        "PageID": 4,
+        "title": "NGO Master",
+        "icon": "<svg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 384 512'><path d='M0 0h384v512H0z' fill='none' /><path fill='currentColor' d='M48 0C21.5 0 0 21.5 0 48v416c0 26.5 21.5 48 48 48h96v-80c0-26.5 21.5-48 48-48s48 21.5 48 48v80h96c26.5 0 48-21.5 48-48V48c0-26.5-21.5-48-48-48zm16 240c0-8.8 7.2-16 16-16h32c8.8 0 16 7.2 16 16v32c0 8.8-7.2 16-16 16H80c-8.8 0-16-7.2-16-16zm112-16h32c8.8 0 16 7.2 16 16v32c0 8.8-7.2 16-16 16h-32c-8.8 0-16-7.2-16-16v-32c0-8.8 7.2-16 16-16m80 16c0-8.8 7.2-16 16-16h32c8.8 0 16 7.2 16 16v32c0 8.8-7.2 16-16 16h-32c-8.8 0-16-7.2-16-16zM168 64h48c8.8 0 16 7.2 16 16s-7.2 16-16 16h-32v64h16v-16c0-8.8 7.2-16 16-16s16 7.2 16 16v24c0 13.3-10.7 24-24 24h-32c-13.3 0-24-10.7-24-24V80c0-8.8 7.2-16 16-16m136 32c-8.8 0-16 7.2-16 16v32c0 8.8 7.2 16 16 16s16-7.2 16-16v-32c0-8.8-7.2-16-16-16m-48 16c0-26.5 21.5-48 48-48s48 21.5 48 48v32c0 26.5-21.5 48-48 48s-48-21.5-48-48zM61.3 71.1l34.7 52V80c0-8.8 7.2-16 16-16s16 7.2 16 16v96c0 7.1-4.6 13.3-11.4 15.3s-14-.6-17.9-6.4L64 132.8V176c0 8.8-7.2 16-16 16s-16-7.2-16-16V80c0-7.1 4.6-13.3 11.4-15.3s14 .6 17.9 6.4' /></svg>",
+        "url": "#",
+        "addurl": "#",
+        "Show": "1",
+        "MoreItem": [
+          {
+            "PageID": 5,
+            "title": "Manage Cause Category",
+            "icon": "",
+            "url": "/donify-admin/manage-ngo-type",
+            "addurl": "/donify-admin/add-ngo-type",
+            "Show": "1"
+          },
+          {
+            "PageID": 6,
+            "title": "Manage NGO",
+            "icon": "",
+            "url": "/donify-admin/manage-ngo",
+            "addurl": "/donify-admin/add-ngo",
+            "Show": "1"
+          },
+          {
+            "PageID": 7,
+            "title": "Manage NGO Fundraiser",
+            "icon": "",
+            "url": "/donify-admin/manage-ngo-fundraiser",
+            "addurl": "/donify-admin/add-ngo-fundraiser",
+            "Show": "1"
+          },
+          {
+            "PageID": 8,
+            "title": "Manage NGO Requirement",
+            "icon": "",
+            "url": "/donify-admin/manage-ngo-requirement",
+            "addurl": "#",
+            "Show": "1"
+          },
+          {
+            "PageID": 9,
+            "title": "Manage NGO Payment",
+            "icon": "",
+            "url": "/donify-admin/manage-customer-ngo-payment",
+            "addurl": "/donify-admin/add-customer-ngo-payment",
+            "Show": "1"
+          }
+        ]
+      },
+      {
+        "PageID": 10,
+        "title": "Manage Donor",
+        "icon": "<svg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'> <path d='M0 0h24v24H0z' fill='none' /> <path fill='currentColor' d='M12 11a5 5 0 0 1 5 5v6h-2v-6a3 3 0 0 0-2.824-2.995L12 13a3 3 0 0 0-2.995 2.824L9 16v6H7v-6a5 5 0 0 1 5-5m-6.5 3q.42.001.81.094a6 6 0 0 0-.301 1.575L6 16v.086a1.5 1.5 0 0 0-.356-.08L5.5 16a1.5 1.5 0 0 0-1.493 1.355L4 17.5V22H2v-4.5A3.5 3.5 0 0 1 5.5 14m13 0a3.5 3.5 0 0 1 3.5 3.5V22h-2v-4.5a1.5 1.5 0 0 0-1.355-1.493L18.5 16q-.264.001-.5.085V16c0-.666-.108-1.306-.308-1.904c.258-.063.53-.096.808-.096m-13-6a2.5 2.5 0 1 1 0 5a2.5 2.5 0 0 1 0-5m13 0a2.5 2.5 0 1 1 0 5a2.5 2.5 0 0 1 0-5m-13 2a.5.5 0 1 0 0 1a.5.5 0 0 0 0-1m13 0a.5.5 0 1 0 0 1a.5.5 0 0 0 0-1M12 2a4 4 0 1 1 0 8a4 4 0 0 1 0-8m0 2a2 2 0 1 0 0 4a2 2 0 0 0 0-4' /> </svg>",
+        "url": "/donify-admin/manage-customer",
+        "addurl": "/donify-admin/addupd-customer",
+        "Show": "1"
+      },
+      {
+        "PageID": 11,
+        "title": "Manage Donation",
+        "icon": "<svg xmlns='http://www.w3.org/2000/svg' width='23' height='23' viewBox='0 0 14 14'> <path d='M0 0h14v14H0z' fill='none' /> <path fill='currentColor' fill-rule='evenodd' d='m7 .5l.406-.291a.5.5 0 0 0-.812 0zm0 0l.406-.291l.002.003l.006.007l.02.03A19 19 0 0 1 7.78.75c.222.33.52.786.817 1.285c.297.497.6 1.046.83 1.561c.22.496.407 1.03.407 1.472c0 .771-.294 1.515-.822 2.066A2.8 2.8 0 0 1 7 8a2.8 2.8 0 0 1-2.01-.866a3 3 0 0 1-.824-2.066c0-.442.187-.976.409-1.472c.23-.515.532-1.064.829-1.56A29 29 0 0 1 6.565.247l.02-.029l.006-.007l.002-.002zm3.298 6.663a2.26 2.26 0 0 1 2.26-2.26c.796 0 1.442.646 1.442 1.443v4.73c0 .695-.277 1.363-.769 1.855l-.885.886a.625.625 0 1 1-.884-.884l.885-.886c.258-.257.403-.607.403-.972V6.346a.19.19 0 0 0-.192-.192a1.01 1.01 0 0 0-1.01 1.01v2.032l.062.059c.65.65.65 1.705 0 2.355l-.735.736a.625.625 0 1 1-.884-.884l.735-.736a.415.415 0 0 0-.093-.657l-.01-.005a.415.415 0 0 0-.484.075L8.71 11.568a.36.36 0 0 0-.104.252v1.555a.625.625 0 1 1-1.25 0V11.82c0-.426.169-.835.47-1.136l1.43-1.429c.29-.29.662-.452 1.042-.482zm-6.596 0a2.26 2.26 0 0 0-2.26-2.26A1.444 1.444 0 0 0 0 6.347v4.73c0 .695.277 1.363.769 1.855l.885.886a.625.625 0 1 0 .884-.884l-.885-.886a1.38 1.38 0 0 1-.403-.972v-4.73c0-.106.086-.192.192-.192c.558 0 1.01.452 1.01 1.01v2.032l-.062.06c-.65.65-.65 1.704 0 2.354l.735.736a.625.625 0 1 0 .884-.884l-.735-.736a.415.415 0 0 1 .587-.587l1.429 1.43a.36.36 0 0 1 .104.25v1.556a.625.625 0 0 0 1.25 0V11.82c0-.426-.169-.835-.47-1.136l-1.43-1.429a1.66 1.66 0 0 0-1.042-.482z' clip-rule='evenodd' /> </svg>",
+        "url": "#",
+        "addurl": "#",
+        "Show": "1",
+        "MoreItem": [
+          {
+            "PageID": 31,
+            "title": "Fund Donate",
+            "icon": "",
+            "url": "/donify-admin/customer-donate",
+            "addurl": "",
+            "Show": "1"
+          },
+          {
+            "PageID": 32,
+            "title": "Monthly Donate",
+            "icon": "",
+            "url": "/donify-admin/customer-monthly-donate",
+            "addurl": "",
+            "Show": "1"
+          }
+        ]
+      },
+      {
+        "PageID": 12,
+        "title": "Monthly Donate",
+        "icon": "<svg xmlns='http://www.w3.org/2000/svg' width='25' height='25' viewBox='0 0 24 24'> <path d='M0 0h24v24H0z' fill='none' /> <g fill='none' fill-rule='evenodd' clip-rule='evenodd'> <path fill='#020202' d='M12.136 8.435a1.54 1.54 0 0 0 1.422-1.312a1.29 1.29 0 0 0-.4-1.122a4.3 4.3 0 0 0-1.603-.752a2.6 2.6 0 0 1-.531-.25c-.09-.07-.19-.14-.2-.27c-.13-1.002 1.652-.722 2.283-.341a.28.28 0 0 0 .39-.08a.29.29 0 0 0-.08-.39a3.4 3.4 0 0 0-.78-.401l.07-.08a.7.7 0 0 0 .1-.22a1 1 0 0 0 0-.241v-.591a.31.31 0 0 0-.14-.39a.33.33 0 0 0-.421.16a5 5 0 0 0-.391.5q-.06.108-.11.22a1.3 1.3 0 0 0-.06.25a1 1 0 0 0 0 .191a3 3 0 0 0-.671 0A1.35 1.35 0 0 0 9.812 4.8a1.32 1.32 0 0 0 .55 1.001a6.2 6.2 0 0 0 1.563.671c.3.12.621.19.591.531c-.03.34-.43.521-.861.571a2.86 2.86 0 0 1-1.523-.28a1 1 0 0 1-.32-.29a2.4 2.4 0 0 1-.26-.461a.32.32 0 1 0-.592.25q.134.375.36.701c.112.16.25.3.412.41q.202.146.43.241a.8.8 0 0 0-.14.26a2 2 0 0 0-.05.251v.591a.32.32 0 0 0 .59.24q.197-.229.361-.48q.063-.11.1-.23a.8.8 0 0 0 .05-.251a.4.4 0 0 0 0-.11c.351.063.71.07 1.062.02' /> <path fill='#020202' d='M7.818 10.328a4.55 4.55 0 0 0 2.414.871a9.6 9.6 0 0 0 2.003-.11a.283.283 0 0 0-.08-.56c-.622.07-1.25.07-1.873 0a3.8 3.8 0 0 1-1.162-.291a3.4 3.4 0 0 1-.861-.541a6.6 6.6 0 0 1-.762-.691a4.27 4.27 0 0 1-.81-4.778a5.44 5.44 0 0 1 3.896-3.095a5.6 5.6 0 0 1 3.135.39a4.9 4.9 0 0 1 2.424 2.004a4.69 4.69 0 0 1 .17 3.946a4.59 4.59 0 0 1-2.895 2.765a.31.31 0 0 0-.231.266a.32.32 0 0 0 .412.344a5.25 5.25 0 0 0 3.435-3.084a5.49 5.49 0 0 0-.07-4.688A5.7 5.7 0 0 0 14.118.582A6.45 6.45 0 0 0 10.362.09a6.44 6.44 0 0 0-4.607 3.756a5.07 5.07 0 0 0 1.182 5.71q.414.416.881.77m13.222 5.14c-.12.852-.44 2.515-.811 4.247a12 12 0 0 1-.772 2.745a2 2 0 0 1-.28.08a10 10 0 0 1-1.172.15c-1.723.18-4.477.26-7.012.27a45 45 0 0 1-4.627-.16a2.2 2.2 0 0 1-.872-.17a1.9 1.9 0 0 1-.45-.701c-.19-.48-.3-1.002-.431-1.462L3.58 16.278c-.15-.591-1.132-.501-1.002 0c.22.7.511 1.392 1.283 4.357q.149.796.38 1.573c.135.396.353.758.641 1.061a5.4 5.4 0 0 0 2.424.591c1.403.12 3.296.16 5.189.13a46 46 0 0 0 6.67-.53a1.8 1.8 0 0 0 1.003-.401c.38-.77.633-1.594.75-2.444c.111-.571.482-2.304.862-5.43c-.03-.28-.741-.07-.741.281' /> <path fill='#0c6fff' d='M3.822 15.617c.941 0 2.383.08 4.056.07c1.873 0 4.007-.06 6.07-.14c2.875-.12 5.51-.311 6.741-.461c.371 0 1.052-.14 1.102-.501a1.06 1.06 0 0 0-.12-.521c-.18-.34-.56-.821-.671-1.002c-.31-.5-.641-1.001-1.002-1.452a32 32 0 0 0-1.673-2.003a.31.31 0 0 0-.44 0a.32.32 0 0 0 0 .45c.54.641 1.082 1.313 1.572 2.004q.488.688.902 1.422c.06.11.16.49.3.761l-1.121.07c-1.453.07-3.596.12-5.87.19l-5.88.181c-2.003.06-3.716.13-4.517.11H3.1c.11-.21.35-.52.4-.61a43 43 0 0 0 1.713-3.656a.28.28 0 0 0-.2-.421a.28.28 0 0 0-.371.14c-.28.61-.581 1.202-.882 1.793s-.63 1.162-1.001 1.743c-.213.313-.39.65-.531 1.001c-.22.902 1.412.832 1.593.832' /> <path fill='#0c6fff' d='M12.436 12.01h-1.683q-1.426.104-2.825.401a.3.3 0 0 0-.25.31a.29.29 0 0 0 .34.291c.842 0 1.663.07 2.504.09h1.673c.952 0 1.883-.17 2.825-.3a.31.31 0 0 0 .29-.33a.32.32 0 0 0-.34-.301c-.861-.06-1.693-.16-2.534-.16' /> </g> </svg>",
+        "url": "/donify-admin/monthly-donate",
+        "addurl": "",
+        "Show": "1"
+      },
+      {
+        "PageID": 25,
+        "title": "Report Master",
+        "icon": "<svg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'><path fill='currentColor' d='M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8zm4 18H6V4h7v5h5zM8 12h8v2H8zm0 4h8v2H8zm0-8h3v2H8z'/></svg>",
+        "url": "#",
+        "addurl": "#",
+        "Show": "1",
+        "MoreItem": [
+          {
+            "PageID": 26,
+            "title": "NGO Wise Report",
+            "icon": "",
+            "url": "/donify-admin/ngo-wise-report",
+            "addurl": "#",
+            "Show": "1"
+          },
+          {
+            "PageID": 27,
+            "title": "Donify Report",
+            "icon": "",
+            "url": "/donify-admin/donify-report",
+            "addurl": "#",
+            "Show": "1"
+          },
+          {
+            "PageID": 28,
+            "title": "Accountant Report",
+            "icon": "",
+            "url": "/donify-admin/accountant-report",
+            "addurl": "#",
+            "Show": "1"
+          },
+          {
+            "PageID": 29,
+            "title": "Invoice Form",
+            "icon": "",
+            "url": "/donify-admin/invoice-form",
+            "addurl": "/donify-admin/add-invoice-form",
+            "Show": "1"
+          },
+          {
+            "PageID": 30,
+            "title": "Sixteen B Form",
+            "icon": "",
+            "url": "/donify-admin/sixteen-b-form",
+            "addurl": "/donify-admin/add-sixteen-b-form",
+            "Show": "1"
+          }
+        ]
+      },
+      {
+        "PageID": 13,
+        "title": "Website Master",
+        "icon": "<svg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 2048 2048'><path fill='currentColor' d='M1024 0q141 0 272 36t245 103t207 160t160 208t103 245t37 272q0 141-36 272t-103 245t-160 207t-208 160t-245 103t-272 37q-141 0-272-36t-245-103t-207-160t-160-208t-103-244t-37-273q0-141 36-272t103-245t160-207t208-160T751 37t273-37m0 1920q123 0 237-32t214-90t182-141t140-181t91-214t32-238q0-123-32-237t-90-214t-141-182t-181-140t-214-91t-238-32q-123 0-237 32t-214 90t-182 141t-140 181t-91 214t-32 238q0 123 32 237t90 214t141 182t181 140t214 91t238 32m597-880l48-144h75l-85 256h-75l-48-144l-48 144h-75l-85-256h75l48 144l48-144h74zm-464-144h75l-85 256h-75l-48-144l-48 144h-75l-85-256h75l48 144l48-144h74l48 144zm-512 0h75l-85 256h-75l-48-144l-48 144h-75l-85-256h75l48 144l48-144h74l48 144z'/></svg>",
+        "url": "#",
+        "addurl": "#",
+        "Show": "1",
+        "MoreItem": [
+          {
+            "PageID": 14,
+            "title": "Manage Blogs",
+            "icon": "",
+            "url": "/donify-admin/manage-blogs",
+            "addurl": "/donify-admin/add-blog",
+            "Show": "1"
+          },
+          {
+            "PageID": 15,
+            "title": "Manage Logo",
+            "icon": "",
+            "url": "/donify-admin/manage-logo",
+            "addurl": "/donify-admin/add-logo",
+            "Show": "1"
+          },
+          {
+            "PageID": 16,
+            "title": "Manage Testimonial",
+            "icon": "",
+            "url": "/donify-admin/manage-testimonials",
+            "addurl": "/donify-admin/add-testimonials",
+            "Show": "1"
+          },
+          {
+            "PageID": 24,
+            "title": "Manage Transformative",
+            "icon": "",
+            "url": "/donify-admin/manage-transformative",
+            "addurl": "/donify-admin/add-transformative",
+            "Show": "1"
+          },
+          {
+            "PageID": 17,
+            "title": "Manage Pages",
+            "icon": "",
+            "url": "/donify-admin/manage-statics",
+            "addurl": "/donify-admin/add-statics",
+            "Show": "1"
+          }
+        ]
+      },
+      {
+        "PageID": 18,
+        "title": "Manage Lead",
+        "icon": "<svg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'><path fill='currentColor' d='M4 20q-.825 0-1.412-.587T2 18V6q0-.825.588-1.412T4 4h16q.825 0 1.413.588T22 6v12q0 .825-.587 1.413T20 20zm8-7L4 8v10h16V8zm0-2l8-5H4zM4 8V6v12z'/></svg>",
+        "url": "/donify-admin/manage-leads",
+        "addurl": "#",
+        "Show": "1"
+      },
+      {
+        "PageID": 19,
+        "title": "Support Ticket",
+        "icon": "<svg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 512 512'> <path d='M0 0h512v512H0z' fill='none' /> <path fill='currentColor' fill-rule='evenodd' d='M422.401 217.174c-6.613-67.84-46.72-174.507-170.666-174.507c-123.947 0-164.054 106.667-170.667 174.507c-23.2 8.805-38.503 31.079-38.4 55.893v29.867c0 32.99 26.744 59.733 59.733 59.733c32.99 0 59.734-26.744 59.734-59.733v-29.867c-.108-24.279-14.848-46.095-37.334-55.253c4.267-39.254 25.174-132.48 126.934-132.48s122.453 93.226 126.72 132.48c-22.44 9.178-37.106 31.009-37.12 55.253v29.867a59.95 59.95 0 0 0 33.92 53.76c-8.96 16.853-31.787 39.68-87.894 46.506c-11.215-17.03-32.914-23.744-51.788-16.023c-18.873 7.72-29.646 27.717-25.71 47.725s21.48 34.432 41.872 34.432a42.67 42.67 0 0 0 37.973-23.68c91.52-10.454 120.747-57.6 129.92-85.334c24.817-8.039 41.508-31.301 41.173-57.386v-29.867c.103-24.814-15.2-47.088-38.4-55.893m-302.933 85.76c0 9.425-7.641 17.066-17.067 17.066s-17.066-7.64-17.066-17.066v-29.867a17.067 17.067 0 1 1 34.133 0zm264.533-29.867c0-9.426 7.641-17.067 17.067-17.067s17.067 7.641 17.067 17.067v29.867c0 9.425-7.641 17.066-17.067 17.066s-17.067-7.64-17.067-17.066z' /> </svg>",
+        "url": "/donify-admin/support-ticket",
+        "addurl": "#",
+        "Show": "1"
+      },
+      {
+        "PageID": 24,
+        "title": "Notification",
+        "icon": "<svg xmlns='http://www.w3.org/2000/svg' width='26' height='26' viewBox='0 0 24 24'> <path d='M0 0h24v24H0z' fill='none' /> <path fill='currentColor' d='M6.429 2.413a.75.75 0 0 0-1.13-.986l-1.292 1.48a4.75 4.75 0 0 0-1.17 3.024L2.78 8.65a.75.75 0 1 0 1.5.031l.056-2.718a3.25 3.25 0 0 1 .801-2.069z' /> <path fill='currentColor' fill-rule='evenodd' d='M6.237 7.7a4.214 4.214 0 0 1 4.206-3.95H11V3a1 1 0 1 1 2 0v.75h.557a4.214 4.214 0 0 1 4.206 3.95l.221 3.534a7.4 7.4 0 0 0 1.308 3.754a1.617 1.617 0 0 1-1.135 2.529l-3.407.408V19a2.75 2.75 0 1 1-5.5 0v-1.075l-3.407-.409a1.617 1.617 0 0 1-1.135-2.528a7.4 7.4 0 0 0 1.308-3.754zm4.206-2.45a2.714 2.714 0 0 0-2.709 2.544l-.22 3.534a8.9 8.9 0 0 1-1.574 4.516a.117.117 0 0 0 .082.183l3.737.449c1.489.178 2.993.178 4.482 0l3.737-.449a.117.117 0 0 0 .082-.183a8.9 8.9 0 0 1-1.573-4.516l-.221-3.534a2.714 2.714 0 0 0-2.709-2.544zm1.557 15c-.69 0-1.25-.56-1.25-1.25v-.75h2.5V19c0 .69-.56 1.25-1.25 1.25' clip-rule='evenodd' /> <path fill='currentColor' d='M17.643 1.355a.75.75 0 0 0-.072 1.058l1.292 1.48a3.25 3.25 0 0 1 .8 2.07l.057 2.717a.75.75 0 0 0 1.5-.031l-.057-2.718a4.75 4.75 0 0 0-1.17-3.024l-1.292-1.48a.75.75 0 0 0-1.058-.072' /> </svg>",
+        "url": "/donify-admin/notifications",
+        "addurl": "#",
+        "Show": "1",
+        "SuperAdminOnly": true
+      },
+      {
+        "PageID": 20,
+        "title": "Location Master",
+        "icon": "<svg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'><g fill='none' stroke='currentColor' stroke-linecap='round' stroke-linejoin='round' stroke-width='2'><path d='M5 9.923c0 4.852 4.244 8.864 6.123 10.402c.27.22.405.332.606.388c.156.044.386.044.542 0c.201-.056.336-.167.606-.388C14.756 18.787 19 14.775 19 9.923a6.9 6.9 0 0 0-2.05-4.895A7.04 7.04 0 0 0 12 3a7.04 7.04 0 0 0-4.95 2.028A6.88 6.88 0 0 0 5 9.923'/><path d='M10 9a2 2 0 1 0 4 0a2 2 0 0 0-4 0'/></g></svg>",
+        "url": "#",
+        "addurl": "#",
+        "Show": "0",
+        "MoreItem": [
+          {
+            "PageID": 21,
+            "title": "Manage Country",
+            "icon": "",
+            "url": "/donify-admin/manage-country",
+            "addurl": "/donify-admin/add-country",
+            "Show": "0"
+          },
+          {
+            "PageID": 22,
+            "title": "Manage State",
+            "icon": "",
+            "url": "/donify-admin/manage-state",
+            "addurl": "/donify-admin/add-state",
+            "Show": "0"
+          },
+          {
+            "PageID": 23,
+            "title": "Manage City",
+            "icon": "",
+            "url": "/donify-admin/manage-city",
+            "addurl": "/donify-admin/add-city",
+            "Show": "0"
+          }
+        ]
+      }
+    ]
+  }
+}

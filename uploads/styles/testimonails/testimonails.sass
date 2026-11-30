@@ -1,0 +1,87 @@
+@import '../_var'
+
+.testimonails-banner
+    margin-top: var(--headerheight)
+    background: #F8ECE6
+    padding: 100px 0
+    text-align: center
+    @include media(540)
+        padding: 60px 0 
+    h1
+        font-weight: 700
+        font-size: 48px
+        line-height: 1.1
+        color: $secondary
+        span
+            color: $primary
+    p
+        font-weight: 400
+        font-size: 16px
+        line-height: 1.4 
+        text-align: center
+        max-width: 380px
+        margin: 15px auto 0
+        @include media(540)
+            max-width: 80%
+.testimonails-secA
+    padding: 50px 0
+    overflow: hidden
+    .tab-nav
+        display: flex
+        justify-content: center
+        align-items: center
+        gap: 80px
+        padding: 0
+        position: relative
+        margin-bottom: 20px
+        @include media(540)
+            justify-content: center
+            // overflow-x: auto
+            gap: 40px
+            margin-bottom: 20px
+        &::before
+            content: ""
+            width: 100vw
+            height: 1px
+            background: $primary
+            position: absolute
+            top: 20%
+            left: 50%
+            transform: translate(-50%, -50%)
+        li
+            font-weight: 500
+            font-size: 20px
+            text-align: center
+            color: $text
+            transition: 0.5s ease
+            position: relative
+            padding: 35px 0 0 
+            cursor: pointer
+            @include media(540)
+                font-size: 18px
+            &.active
+                color: $primary
+                &::before
+                    background: $primary
+            &::before
+                content: ""
+                height: 22px
+                width: 22px
+                border-radius: 50%
+                border: 1px solid #F36E2A
+                background: $white
+                position: absolute
+                top: 18%
+                left: 50%
+                transform: translate(-50%, -50%)
+                transition: 0.5s ease
+    .testimonails-grid
+        display: grid
+        grid-template-columns: repeat(3, 1fr)
+        gap: 30px 20px
+        padding: 50px 0
+        @include media(1024)
+            grid-template-columns: repeat(2, 1fr)
+        @include media(540)
+            grid-template-columns: repeat(1, 1fr)
+

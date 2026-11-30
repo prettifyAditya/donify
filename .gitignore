@@ -1,0 +1,13 @@
+.next
+node_modules
+.env
+dist
+build
+db.js
+server.js
+server.mjs
+.htaccess
+uploads/OnlineImages/
+package-lock.json
+next.config.ts
+next-env.d.ts

@@ -1,0 +1,184 @@
+@import './_var'
+
+
+.form
+    --labelbefore: var(--text)
+    --labelafter: var(--black)
+    --borderbefore: var(--text)
+    --borderafter: var(--black)
+    --labelfontbefore: 16px
+    --labelfontafter: 14px
+    --font: 500
+    --inputsize: 42px
+    --color: var(--black)
+    --borderwidth: 1px
+    --labelbackground: none
+    --font: normal
+    --textareaheight: 86px
+    --paddingleftright: 0px
+    &.white
+        --labelbefore: #FFFFFFB2
+        --labelafter: var(--white)
+        --borderbefore: #FFFFFFB2
+        --borderafter: var(--white)
+        --color: var(--white)
+        .form-group
+            input, textarea
+                caret-color: $white
+                &:-webkit-autofill
+                    -webkit-text-fill-color: #fff !important
+    .form-group
+        position: relative
+        flex: 0 1 100%
+        max-width: 100%
+        width: 100%
+        --selectheight: var(--inputsize)
+        line-height: 0
+        &.hasCalender
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1em' height='1em' viewBox='0 0 24 24'%3E%3Cpath fill='%237E84A3' d='M19 4h-2V3a1 1 0 0 0-2 0v1H9V3a1 1 0 0 0-2 0v1H5a3 3 0 0 0-3 3v12a3 3 0 0 0 3 3h14a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3m1 15a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1v-7h16Zm0-9H4V7a1 1 0 0 1 1-1h2v1a1 1 0 0 0 2 0V6h6v1a1 1 0 0 0 2 0V6h2a1 1 0 0 1 1 1Z'/%3E%3C/svg%3E")
+            background-repeat: no-repeat
+            background-position: 100% 50%
+            &.hasCalender-white
+                background-image: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='1em' height='1em' viewBox='0 0 24 24'><path fill='%23ffffff' d='M19 4h-2V3a1 1 0 0 0-2 0v1H9V3a1 1 0 0 0-2 0v1H5a3 3 0 0 0-3 3v12a3 3 0 0 0 3 3h14a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3m1 15a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1v-7h16Zm0-9H4V7a1 1 0 0 1 1-1h2v1a1 1 0 0 0 2 0V6h6v1a1 1 0 0 0 2 0V6h2a1 1 0 0 1 1 1Z'/></svg>")
+        &.active
+            &::after
+                width: 100%
+        &::before,&::after
+            content: ''
+            position: absolute
+            bottom: 0
+            left: 0
+            right: 0
+            height: var(--borderwidth)
+            transition: .5s ease
+        &::before
+            background: var(--borderbefore)
+        &::after
+            width: 0
+            background: var(--borderafter)
+        label
+            font-weight: var(--font)
+            position: absolute
+            top: calc((var(--inputsize) / 2) - (var(--labelfontbefore) / 2))
+            left: var(--paddingleftright)
+            color: var(--labelbefore)
+            line-height: 1
+            font-size: var(--labelfontbefore)
+            background: none
+            transition: .3s ease
+            user-select: none
+            pointer-events: none
+        input,textarea
+            height: calc(var(--inputsize) - var(--borderwidth))
+            border: none
+            resize: none
+            border-radius: 0px !important
+            width: 100%
+            background: none
+            color: var(--color)
+            font-size: inherit
+            font-family: inherit
+            cursor: initial
+            padding: 0 var(--paddingleftright)
+            &:focus,&.valid
+                outline: none
+                & ~ label
+                    font-size: var(--labelfontafter)
+                    color: var(--labelafter)
+                    top: calc(var(--labelfontafter) / -2)
+                    // background: var(--labelbackground)
+        textarea
+            height: var(--textareaheight)
+            border: none
+            resize: none
+            border-radius: 0px !important
+            width: 100%
+            background: none
+            color: var(--color)
+            font-size: inherit
+            font-family: inherit
+            line-height: 1.2
+            cursor: initial
+            @include scrollbar(2px,none,$primary,15px)
+            padding: 0 var(--paddingleftright)
+            padding-right: 15px
+            &:focus,&.valid
+                outline: none
+                margin-top: 13px
+                height: calc(var(--textareaheight) - 13px)
+        
+    .submit-grp
+        &:not(.text-left)
+            text-align: center
+            margin-top: 23px
+.form
+    .form-group
+        &.date-picker 
+            position: relative
+            .calendar 
+                position: absolute
+                top: calc(100% + 8px)
+                left: 0
+                z-index: 100
+                background: #fff
+                border: 1px solid #ddd
+                border-radius: 10px
+                box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08)
+                .rdp-month_caption
+                    margin-bottom: 10px
+                    padding: 0 20px
+                    font-size: 16px
+                    color: #00000087
+                .rdp-nav
+                    button
+                        svg
+                            fill: $black
+                .rdp-today:not(.rdp-outside)
+                    color: $primary
+                .rdp-selected .rdp-day_button
+                    border:1px solid $primary
+
+            .form-control 
+                cursor: pointer
+        &.date-input
+            position: relative
+            .file-wrap
+                display: flex
+                justify-content: space-between
+                align-items: center
+                position: absolute
+                width: 100%
+                height: 100%
+                inset: 0
+                img
+                    width: 20px
+                    height: 20px
+                    object-fit: cover
+                .file-name
+                    font-weight: 400
+                    font-size: 16px
+                    color: #666666CC
+                    white-space: nowrap
+                    width: 85%
+                    overflow: hidden
+            label
+                font-weight: 500
+                position: absolute
+                top: -11px
+                left: 0
+                color: $text
+                line-height: 1
+                font-size: 16px
+                background: none
+                transition: .3s ease
+                user-select: none
+                pointer-events: none
+                
+.filter-ul
+    li
+        @include checkbox-full
+        &:not(:last-child)
+            margin-bottom: 10px
+        p
+            font-size: 14px
+            color: $text

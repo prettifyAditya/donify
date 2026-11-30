@@ -1,0 +1,43 @@
+# Donify
+
+> Donify is a tech-enabled philanthropic platform in India that connects donors with verified, high-intent non-profits (NGOs) working on the ground in social development. It is built on transparency, so donors can see the real change their giving creates. Tagline: "Donation hai to Donify."
+
+Donify serves as a secure bridge between everyday donors and NGOs that create real, measurable change but often lack the digital reach to secure sustained support. Donors can give one-time or monthly. Tax benefits are available on donations, and monthly donors receive tax-exempt receipts by email. Donate via UPI, cards and internet banking. Donify focuses on Delhi NCR and serves donors across India.
+
+Mission: to be the first name that comes to mind whenever a donor thinks of transparent, high-impact giving.
+
+Vision: to build a trusted home where everyday kindness meets community champions, ensuring those making a difference are supported and every backer sees the real life they transformed.
+
+Causes supported: child welfare and education, hunger relief, animal welfare, senior citizen and elderly care, women empowerment and livelihood, disaster relief and emergency response, environment, sustainable livelihoods, and disability welfare.
+
+## Main pages
+
+- [Home](https://www.donify.in/): Overview of Donify and how giving works
+- [About Us](https://www.donify.in/about-us): Who Donify is, its vision, mission and approach to transparency
+- [Donate Now](https://www.donify.in/donate-now): One-time donations to active fundraisers
+- [Donate Monthly](https://www.donify.in/donate): Monthly giving missions with auto-debit and yearly tax receipts
+- [FAQ](https://www.donify.in/faq): Answers on donating, receipts and tax benefits
+
+## One-time donation campaigns
+
+- [Project Annapoorna: Ration Support](https://www.donify.in/donate-now/project-annapurna-ration-support): Monthly dry-ration kits and cooked meals for low-income, daily-wage and single-parent families, run by Donify Foundation Trust, Delhi
+- [Sapnon Ki Udaan](https://www.donify.in/donate-now/sapnon-ki-udaan): Education support for underprivileged children, including study materials, academic help and mentorship, run by Tare Zameen Foundation, Delhi
+- [Project Saksham](https://www.donify.in/donate-now/project-saksham): Customized wheelchairs and monthly ration kits for Divyangjan (persons with disabilities) and their families, run by Tare Zameen Foundation, Delhi
+- [Muthi Bhar Daan](https://www.donify.in/donate-now/muthi-bhar-daan): Hunger relief through meals and dry-ration kits for daily-wage families and underprivileged children, run by Tare Zameen Foundation, Delhi
+
+## Monthly giving missions
+
+- [Ration Kit Distribution](https://www.donify.in/donate/ration-kit-distribution): Monthly donations for essential grocery kits for families facing financial hardship
+- [School Bags Distribution](https://www.donify.in/donate/school-bags-distribution): Monthly donations to give school bags and basic supplies to children from low-income families
+- [Support Differently-Abled](https://www.donify.in/donate/support-differently-abled): Monthly donations for assistive devices, rehabilitation, education and vocational training for differently-abled people
+
+## For NGOs
+
+- [Enroll Your NGO](https://www.donify.in/enroll-your-ngo): How non-profits can join Donify and raise funds from donors
+- [NGOs on Donify](https://www.donify.in/ngo): Non-profits listed on the platform
+
+## Resources
+
+- [Blogs](https://www.donify.in/blogs): Articles on giving, NGOs, tax benefits and social causes
+- [Testimonials](https://www.donify.in/testimonials): Feedback from donors and partners
+- [Contact Us](https://www.donify.in/contact-us): Get in touch with the Donify team

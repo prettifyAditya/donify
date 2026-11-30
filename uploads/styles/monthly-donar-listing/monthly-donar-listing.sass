@@ -1,0 +1,887 @@
+@import '../_var'
+
+.monthly-donar-listing-banner
+    margin-top: var(--headerheight)
+    .banner
+        height: calc( 100vh - var(--headerheight) )
+        overflow: hidden
+        position: relative
+        @include media(768)
+            height: calc( 70vh - var(--headerheight))
+        @include media(540)
+            height: calc( 70vh - var(--headerheight))
+        @include media(370)
+            height: calc( 80vh - var(--headerheight))
+        img
+            height: 100%
+            width: 100%
+            object-fit: cover
+        .banner-wrapper
+            position: absolute
+            bottom: 7%
+            width: 100%
+            .box-wrapper
+                background: $white
+                width: 439px
+                border-radius: 10px
+                padding: 30px
+                margin-left: auto
+                display: flex
+                flex-direction: column
+                gap: 12px
+                @include media(540)
+                    width: 100%
+                    padding: 20px 15px
+                h1
+                    color: $secondary
+                    margin-bottom: 10px
+                    font-weight: 700
+                    font-size: 32px
+                    text-align: center
+                    max-width: 269px
+                    margin: auto
+                    line-height: 1.1
+                    margin-bottom: 20px
+                    @include media(540)
+                        font-size: 24px
+                        line-height: 1.2
+                        max-width: 100%
+                    @include media(370)
+                        font-size: 26px
+                        line-height: 1.2
+                        max-width: 75%
+                .select-wrapper
+                    position: relative
+                    .select-dropdown
+                        width: 100%
+                        padding: 12px 16px 12px 14px
+                        border: 1px solid #ddd
+                        border-radius: 8px
+                        appearance: none
+                        background: $white
+                        cursor: pointer
+                        color: $text
+                        font-weight: 400
+                        font-size: 16px
+                        height: 50px
+                        &:focus
+                            outline: none
+                            border-color: $secondary
+                        img
+                            width: 17px
+                            height: 11px
+                        .sel-display
+                            font-weight: 400
+                            font-size: 16px
+                            line-height: 1.2
+                            color: $text
+                        .sel-panel
+                            width: 100%
+                            .sel-panel-inner
+                                ul
+                                    li
+                                        white-space: nowrap
+                .donation-box__input-wrapper
+                    width: 100%
+                .donation-box__input
+                    position: relative
+                    width: 100%
+                    padding: 12px 14px
+                    border: 1px solid #ddd
+                    border-radius: 8px
+                    color: #666
+                    box-sizing: border-box
+                    font-weight: 400
+                    font-size: 16px
+                    &:focus
+                        outline: none
+                        border-color: $secondary
+                .donation-box__presets
+                    display: flex
+                    gap: 8px
+                    width: 100%
+                    position: relative
+                    margin-top: 10px
+                    .most-popular
+                        font-weight: 600
+                        font-size: 12px
+                        line-height: 1
+                        letter-spacing: 5%
+                        position: absolute
+                        top: -6%
+                        left: 50%
+                        transform: translate(-50%,-50%)
+                        z-index: 1
+                .donation-box__preset-btn
+                    position: relative
+                    flex: 1
+                    padding: 14px 6px
+                    border: 1px solid #ddd
+                    border-radius: 8px
+                    background: $white
+                    color: #666666
+                    cursor: pointer
+                    transition: all 0.2s ease
+                    text-align: center
+                    margin-top: 10px
+                    font-weight: 400
+                    font-size: 16px
+                    @include media(540)
+                        font-size: 14px
+                        padding: 10px 6px
+                    &:hover
+                        border-color: $secondary
+                        color: $secondary
+                    &.active
+                        border-color: $secondary
+                        background: #E4EDF8
+                        color: $secondary
+                .donation-box__submit
+                    border-radius: 5px
+                    border: none
+                    text-align: center
+                    padding: 15px 0
+                    margin-top: 20px
+                    &::before
+                        content: ""
+                        position: absolute
+                        top: 0
+                        left: 0
+                        width: 100%
+                        height: 100%
+                        background: $gradient-a
+                        transition: 0.8s ease
+                        z-index: -1
+                        border-radius: 10px
+                    &::after
+                        content: ""
+                        position: absolute
+                        top: 0
+                        left: 0
+                        width: 100%
+                        height: 100%
+                        background: $gradient-b
+                        transition: 0.8s ease
+                        opacity: 0
+                        z-index: -1
+                        border-radius: 10px
+                    &:hover
+                        &::after
+                            opacity: 1
+             
+
+.monthly-donar-listing-section
+    padding: 50px 0  0 0
+    .heading
+        margin-bottom: 20px
+        h2
+            @include media(540)
+                text-align: center
+    .grid-box
+        display: grid
+        grid-template-columns: repeat(3,1fr)
+        gap: 35px 20px 
+        padding: 10px 0 60px
+        @include media(1024)
+            grid-template-columns: repeat(2,1fr)
+        @include media(540)
+            grid-template-columns: repeat(1,1fr)
+
+// ==================================== Fundraiser Detial Sass ==================================== // 
+
+
+:root
+    --ink: #1c1b18
+    --accent: #b86b3a
+    --accent-light: rgba(184,107,58,0.12)
+    --muted: #7a7163
+    --white: #ffffff
+    --shadow: 0 32px 80px rgba(28,27,24,0.18)
+.soh-root
+    display: flex
+    align-items: center
+    justify-content: center
+    margin: 30px 0 0 0 
+    padding: 0
+    position: relative
+    overflow: hidden
+.soh-wrap
+    width: 100% 
+    max-width: 980px 
+    position: relative 
+    z-index: 1 
+
+/* Header */
+.soh-header
+    margin-bottom: 56px 
+    display: none
+.soh-tag 
+    display: block 
+    font-size: 10.5px 
+    font-weight: 500 
+    letter-spacing: 0.2em 
+    text-transform: uppercase 
+    color: var(--accent) 
+    margin-bottom: 10px 
+.soh-title
+    font-size: clamp(38px, 5.5vw, 62px) 
+    font-weight: 400 
+    color: var(--ink) 
+    line-height: 1.05 
+    letter-spacing: -0.015em 
+    span 
+        color: var(--accent) 
+
+/* Body grid */
+.soh-body 
+    display: grid 
+    grid-template-columns: 280px 1fr 
+    gap: 40px
+    align-items: center 
+    overflow: hidden
+
+/* ── Left: Swiper ── */
+.soh-swiper-col
+    position: relative
+    overflow: hidden
+/* Swiper overrides */
+
+.soh-swiper
+    // width: 220px !important
+    // margin: 0 auto !important
+    margin: 0 !important
+    width: 100% !important
+    height: 460px !important
+    overflow: visible !important
+
+.soh-swiper
+    .swiper-slide 
+        border-radius: 14px 
+        overflow: hidden 
+        transition: box-shadow 0.4s ease, opacity 0.4s ease !important 
+        cursor: pointer 
+        img 
+            width: 100% 
+            height: 100% 
+            object-fit: cover 
+            object-position: top center 
+            display: block 
+            transition: transform 0.6s ease 
+        &:hover 
+            img 
+                transform: scale(1.04) 
+        &:not(.swiper-slide-active) 
+            opacity: 0.48 
+    .swiper-slide-active 
+        z-index: 10 !important 
+.slide-gradient
+    position: absolute 
+    inset: 0 
+    background: linear-gradient(to top, rgba(28,27,24,0.6) 0%, rgba(28,27,24,0.05) 55%, transparent 100%) 
+    border-radius: 14px 
+    pointer-events: none
+
+/* Vertical dots */
+.soh-dots
+    position: absolute 
+    right: -22px 
+    top: 50% 
+    transform: translateY(-50%) 
+    display: flex 
+    flex-direction: column 
+    gap: 7px 
+    align-items: center 
+.soh-dot
+    width: 4px 
+    border-radius: 3px 
+    background: rgba(28,27,24,0.18) 
+    transition: all 0.35s cubic-bezier(0.4,0,0.2,1) 
+    height: 5px 
+    &.active 
+        height: 20px 
+        background: $secondary
+
+/* ── Right: Content ── */
+.soh-content 
+    display: flex 
+    flex-direction: column 
+    background: #F2F2F2
+    padding: 30px 50px
+    border-radius: 10px
+    height: 100%
+    justify-content: center
+.soh-desc 
+    line-height: 1.5
+    color: $text
+    margin-bottom: 40px 
+    max-width: 430px 
+    font-weight: 400
+    font-size: 16px
+
+
+/* Person row */
+
+.soh-person 
+    display: flex 
+    align-items: center 
+    gap: 18px 
+.soh-bar 
+    width: 2.5px 
+    height: 54px 
+    background: $secondary
+    border-radius: 2px 
+    flex-shrink: 0 
+.soh-info 
+    display: flex 
+    flex-direction: column 
+    gap: 3px 
+.soh-name 
+    color: $black
+    font-weight: 500
+    font-size: 18px
+.soh-age 
+    color: $text
+    font-weight: 500
+    font-size: 14px
+.soh-nav 
+    margin-left: auto 
+    display: flex 
+    gap: 10px 
+.soh-btn
+    width: 44px 
+    height: 44px 
+    border-radius: 50% 
+    border: 1.5px solid rgba(28,27,24,0.14) 
+    background: var(--white) 
+    display: flex 
+    align-items: center 
+    justify-content: center 
+    cursor: pointer 
+    color: var(--ink) 
+    transition: all 0.24s ease 
+    box-shadow: 0 2px 10px rgba(28,27,24,0.07) 
+    svg 
+        width: 16px 
+        height: 16px 
+    &:hover 
+        border-color: $secondary
+        background: $secondary
+        color: var(--white) 
+        transform: translateY(-2px) 
+        box-shadow: 0 6px 20px rgba(184,107,58,0.32) 
+    &:active 
+        transform: translateY(0) 
+
+/* Content fade animation */
+
+@keyframes sohFadeIn
+    from
+        opacity: 0
+        transform: translateX(22px)
+    to
+        opacity: 1
+        transform: translateX(0)
+.soh-content-inner
+    animation: sohFadeIn 0.46s cubic-bezier(0.4,0,0.2,1) both
+
+/* Responsive */
+@media (max-width: 540px) 
+    .soh-body  
+        grid-template-columns: 1fr
+        gap: 44px
+    .soh-swiper  
+        width: 180px !important
+        height: 380px !important
+    .soh-swiper-col 
+        display: flex
+        justify-content: center
+        pointer-events: none
+        .swiper
+            flex: 1
+    .soh-dots 
+        right: -18px
+    .soh-content
+        padding: 30px 25px
+
+
+.hero-banner 
+    &.monthly-donner-detail-banner
+        &::before
+            background: linear-gradient(#6660 2.88%, #000000cc 85.58%)
+        .bg-background 
+            .container 
+                @include media(1024)
+                    .bg-wrapper
+                        text-align: center
+                        h1
+                            margin-bottom: 10px
+                            @include media(370)
+                                font-size: 22px
+                        p
+                            margin: 0 auto 20px
+                            @include media(540)
+                                max-width: 90%
+                                font-size: 14px
+                                font-weight: normal
+.monthly-donor-detail-secA
+    padding: 50px 0 20px 0 
+    .grid-box
+        display: grid
+        grid-template-columns: 1fr 380px
+        gap: 50px
+        @include media(1024)
+            display: flex
+            flex-direction: column
+        .col-left
+            flex: 1
+            h2
+                font-weight: 600
+                color: black
+                font-size: 24px
+                margin-bottom: 10px
+                line-height: 1.2
+            p
+                margin-bottom: 10px
+            ul
+                padding-left: 18px
+                margin-bottom: 10px
+                @include media(675)
+                    padding-left: 10px
+                li
+                    position: relative
+                    padding-left: 28px
+                    @include media(675)
+                        padding-left: 20px
+                    &:not(:last-child)
+                        margin-bottom: 6px
+                    &::before
+                        content: ''
+                        position: absolute
+                        top: 8px
+                        left: 0
+                        width: 10px
+                        aspect-ratio: 1
+                        border-radius: 50%
+                        background: var(--primary)
+                        @include media(520)
+                            width: 6px
+            h3
+                font-weight: 600
+                color: black
+                font-size: 20px
+                margin: 20px 0 10px 0
+                line-height: 1.2
+            .natural-disasters
+                margin: 30px 0
+                .swiper
+                    width: 735px
+                    @include media(1024)
+                        width: 85%
+                    @include media(540)
+                        width: 100%
+                    .swiper-wrapper
+                        .swiper-slide div
+                            display: flex
+                            justify-content: space-between
+                            gap: 30px
+                            @include media(540)
+                                gap: 20px
+                            figure
+                                width: 90px
+                                height: 90px
+                                border-radius: 5px
+                                overflow: hidden
+                                img
+                                    height: 100%
+                                    width: 100%
+                                    object-fit: cover
+                            figcaption
+                                flex: 1
+                                h4
+                                    font-weight: 600
+                                    font-size: 16px
+                                    line-height: 24px
+                                    color: $black
+                                    margin-bottom: 5px
+                                p
+                                    font-weight: 400
+                                    font-size: 16px
+                                    line-height: 1.2
+                    
+            .our-mission-sec
+                background: #F8ECE6
+                border-radius: 10px
+                padding: 40px 40px 0 40px
+                position: relative
+                overflow: hidden
+                margin-top: 30px
+                @include media(540)
+                    padding: 40px 20px 0
+                h2
+                    color: $secondary
+                ul
+                    border-left: 1px solid $secondary
+                    padding-top: 10px
+                    padding-left: 0 !important
+                    position: relative
+                    z-index: 1
+                    li
+                        max-width: 402px
+                        padding: 0 0 30px 40px
+                        position: relative
+                        &::before
+                            content: ""
+                            position: absolute
+                            top: 13%
+                            left: -0.2%
+                            transform: translate(-50%,-50%)
+                            height: 15px
+                            width: 15px
+                            background: $secondary
+                            border-radius: 50%
+                .vector-img
+                    z-index: 0
+                    width: 386px
+                    height: 304px
+                    position: absolute
+                    bottom: -5%
+                    right: -8%
+                    scale: -.7
+                    @include media(540)
+                        width: 195px
+                        height: 200px
+                    img
+                        height: 100%
+                        width: 100%
+                        object-fit: contain
+            .impact-so-far
+                margin: 30px 0 0 0
+                .flex-box
+                    display: flex
+                    justify-content: space-between
+                    gap: 20px
+                    margin-top: 25px
+                    @include media(768)
+                        flex-direction: column
+                    figure                        
+                        max-width: 295px
+                        flex: 0 1 100%
+                        height: 377px
+                        border-radius: 10px
+                        overflow: hidden
+                        line-height: 0
+                        @include media(768)
+                            max-width: 100%
+                        @include media(540)
+                            max-height: 300px
+                            height: 100%
+                        img
+                            height: 100%
+                            width: 100%
+                            object-fit: cover
+                    .impact-accordian
+                        flex: 1
+                        .accordian-wrapper
+                            margin: 0
+                            border-radius: 0
+                            &.open
+                                background: #F1F1F1
+                                .title
+                                    h4
+                                        padding: 24px 24px 0px 24px
+                            .title
+                                h4
+                                    padding: 18px
+                            a
+                                margin: 0px 24px 24px 24px
+                                border-radius: 5px
+                                border: none
+                                text-align: center
+                                padding: 14px 18px
+                                &::before
+                                    content: ""
+                                    position: absolute
+                                    top: 0
+                                    left: 0
+                                    width: 100%
+                                    height: 100%
+                                    background: $gradient-a
+                                    transition: 0.8s ease
+                                    z-index: -1
+                                    border-radius: 10px
+                                &::after
+                                    content: ""
+                                    position: absolute
+                                    top: 0
+                                    left: 0
+                                    width: 100%
+                                    height: 100%
+                                    background: $gradient-b
+                                    transition: 0.8s ease
+                                    opacity: 0
+                                    z-index: -1
+                                    border-radius: 10px
+                                &:hover
+                                    &::after
+                                        opacity: 1
+            .contribution
+                margin: 40px 0 
+                h2
+                    margin-bottom: 20px
+                .contribution-swiper
+                    max-width: 850px
+                    @include media(1024)
+                        max-width: 100%
+                    .swiper-slide
+                        figure
+                            height: 338px
+                            border-radius: 10px
+                            overflow: hidden
+                            line-height: 0
+                            margin-bottom: 20px
+                            img
+                                height: 100%
+                                width: 100%
+                                object-fit: cover
+                        figcaption
+                            h4
+                                font-weight: 600
+                                font-size: 18px
+                                line-height: 1.1
+                                margin-bottom: 5px
+                                color: $black
+                            p
+                                font-weight: 400
+                                font-size: 16px
+                                line-height: 1.3
+                                color: $text
+                .swiper-pagination-progressbar
+                    position: relative
+                    height: 3px
+                    background: #D0D0D0
+                .swiper-pagination-progressbar-fill
+                    background: $secondary !important
+                .custom-pagination
+                    display: flex
+                    align-items: center
+                    justify-content: space-between
+                    gap: 0px
+                    margin: 30px 0 0 0
+                    @include media(540)
+                        margin: 10px 0 0
+                    .swiper-pagination
+                        width: 84%
+                        position: relative
+                        z-index: 1
+                        @include media(540)
+                            width: 65%
+                        .swiper-pagination-progressbar-fill
+                            background: $white
+                    .swiper-nav
+                        display: flex
+                        align-items: center
+                        justify-content: space-between
+                        gap: 20px
+                        position: relative
+                        top: 9%
+                        width: fit-content
+                        flex-direction: row
+                        margin: 0
+                        width: 12%
+                        @include media(1024)
+                            width: auto
+                        @include media(991) 
+                            top: 6%
+
+        .col-right
+            box-shadow: 0px 2px 8px 0px #63636333
+            height: fit-content
+            border-radius: 10px
+            position: sticky
+            top: calc( var(--headerheight) + 20px  )
+            padding: 30px
+            width: 380px
+            max-width: 380px
+            @include media(1024)
+                width: 100%
+                max-width: 100%
+            @include media(540)
+                padding: 20px
+            h2
+                font-weight: 700
+                font-size: 24px
+                line-height: 1.1
+                max-width: 80%
+                margin: 0 auto 30px
+                text-align: center
+                @include media(540)
+                    max-width: 100%
+            .donation-box__input-wrapper
+                width: 100%
+            .donation-box__input
+                width: 100%
+                padding: 12px 14px
+                border: 1px solid #ddd
+                border-radius: 8px
+                color: #666
+                box-sizing: border-box
+                font-weight: 400
+                font-size: 16px
+                &:focus
+                    outline: none
+                    border-color: $primary
+            .donation-box__presets
+                display: flex
+                gap: 8px
+                width: 100%
+                position: relative
+                margin: 30px 0 20px 0
+                .most-popular
+                    font-weight: 600
+                    font-size: 12px
+                    line-height: 1
+                    letter-spacing: 5%
+                    color: $primary
+                    position: absolute
+                    top: -6%
+                    left: 50%
+                    transform: translate(-50%,-50%)
+                    z-index: 1
+            .donation-box__preset-btn
+                position: relative
+                flex: 1
+                padding: 10px 6px
+                border: 1px solid #ddd
+                border-radius: 8px
+                background: $white
+                color: #666666
+                cursor: pointer
+                transition: all 0.2s ease
+                text-align: center
+                margin-top: 10px
+                font-weight: 400
+                font-size: 16px
+                &:hover
+                    border-color: $primary
+                    color: $primary
+                &.active
+                    border-color: $primary
+                    background: #FAF2EB
+                    color: $primary
+            .bottom-btn-submit
+                display: flex
+                gap: 20px
+                flex-direction: column
+                button:first-child
+                    border-radius: 5px
+                    text-align: center
+                    padding: 15px 0
+                    margin-top: 20px
+                a:last-child
+                    border-radius: 5px
+                    text-align: center
+                    padding: 15px 0
+                    text-align: center
+
+.monthly-donar-detail-secB
+    padding: 50px 0
+    @include media(540)
+        padding: 50px 0 0 0 
+    .heading
+        h2
+            margin-bottom: 40px
+            text-align: center
+    .grid-box
+        display: grid
+        grid-template-columns: repeat(3, 1fr)
+        gap: 20px
+        @include media(768)
+            grid-template-columns: repeat(2, 1fr)
+        @include media(540)
+            grid-template-columns: repeat(1, 1fr)
+        .col
+            border: 1px solid #DBDBDB
+            border-radius: 10px
+            padding: 24px 20px
+            text-align: center
+            figure
+                height: 45px
+                width: 45px
+                margin: auto
+                img
+                    height: 100%
+                    width: 100%
+                    object-fit: contain
+            h4
+                font-weight: 600
+                font-size: 18px
+                color: $secondary
+                margin-bottom: 8px
+            p
+                max-width: 80%
+                margin: auto
+
+.faq-sec
+    padding: 50px 0
+    background: #F8ECE6
+    position: relative
+    overflow: hidden
+    .vector-img
+        z-index: 0
+        width: 203px
+        height: 211px
+        position: absolute
+        bottom: 0%
+        left: 1%
+        img
+            height: 100%
+            width: 100%
+            object-fit: contain
+    .flex-box
+        position: relative
+        @include media(768)
+            flex-direction: column
+        .col:first-child
+            @include media(768)
+                text-align: center
+                margin: 0 auto 30px
+            h2
+                font-weight: 700
+                font-size: 36px
+                line-height: 1.1
+                margin: 0 0 30px 0
+                max-width: 427px
+                @include media(768)
+                    text-align: center
+                    margin: 0 auto 30px
+                    max-width: 100%
+                @include media(540)
+                    font-size: 28px
+
+
+        .col:last-child
+            flex: 1
+            max-width: 60%
+            margin-left: auto
+            @include media(768)
+                max-width: 100%
+        
+
+.similar-missions
+    padding: 50px 0 
+    h2
+        text-align: center
+        margin-bottom: 30px
+        @include media(540)
+            margin-bottom: 20px
+    .swiper-group
+        position: relative
+        .custom-pagination
+            position: absolute
+            bottom: -7% !important
+            width: 100%
+            top: auto !important
+            display: none
+            @include media(540)
+                display: block
+    

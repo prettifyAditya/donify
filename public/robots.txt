@@ -1,0 +1,43 @@
+# robots.txt for https://www.donify.in
+
+# All crawlers (Googlebot, Bingbot, etc.)
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /checkout
+Disallow: /payment
+Disallow: /thank-you
+Disallow: /pay-now
+
+# AI search and answer-engine crawlers.
+# Rules are repeated here on purpose: a crawler with its own group
+# ignores the "*" group above.
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Applebot
+User-agent: Bingbot
+Allow: /
+Disallow: /api/
+Disallow: /checkout
+Disallow: /payment
+Disallow: /thank-you
+Disallow: /pay-now
+
+# AI training crawlers (allowed; client can change to "Disallow: /" if preferred)
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: CCBot
+Allow: /
+Disallow: /api/
+Disallow: /checkout
+Disallow: /payment
+Disallow: /thank-you
+Disallow: /pay-now
+
+Sitemap: https://www.donify.in/sitemap.xml

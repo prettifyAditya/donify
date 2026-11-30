@@ -1,0 +1,179 @@
+
+@import '../_var'
+    
+.contact-secA
+    margin-top: var(--headerheight)
+    padding: 60px 0 40px
+    @include media(540)
+        padding: 60px 0 40px 0
+    .flex-box
+        display: flex
+        justify-content: center
+        gap: 80px
+        background-image: url("/assets/images/contact/map-ico.png")
+        background-size: contain   
+        background-position: center
+        align-items: center
+        background-repeat: no-repeat
+        width: 100%
+        min-height: 500px
+        @include media(768)
+            gap: 30px
+        @include media(540)
+            flex-direction: column
+            background: none
+        .col:last-child
+            figure
+                @include media(540)
+                    max-width: 70%
+                    margin: auto
+                    height: fit-content
+                .logo-wrapper
+                    width: 100%
+                    .circle-wrapper
+                        width: 85%
+                        height: fit-content
+        .col:first-child
+            h1
+                color: $secondary
+                margin-bottom: 30px
+                @include media(540)
+                    text-align: center
+            .col-flex
+                margin-bottom: 20px
+                display: flex
+                gap: 20px
+                figure
+                    height: 35px
+                    width: 35px
+                    img
+                        height: 100%
+                        width: 100%
+                        object-fit: contain
+                p
+                    max-width: 274px
+                    font-weight: 400
+                    font-size: 16px
+                    line-height: 24px
+                    margin-bottom: 20px
+                    color: $black
+                .action
+                    font-weight: 400
+                    font-size: 16px
+                    line-height: 24px
+                    color: $black
+
+.contact-secB
+    height: 95vh
+    overflow: hidden
+    line-height: 0
+    position: relative
+    @include media(768)
+        height: 70vh
+    @include media(540)
+        height: 110vh
+
+    img
+        height: 100%
+        width: 100%
+        object-fit: cover
+    .banner-wrapper
+        bottom: 50%
+        transform: translateY(50%)
+        .form-sec
+            width: 586px
+            height: fit-content
+            border-radius: 10px
+            background: $white
+            padding: 30px 50px
+            margin-left: auto
+            @include media(768)
+                margin: auto
+            @include media(540)
+                width: 100%
+                padding: 30px 30px
+            h2
+                font-weight: 700
+                font-size: 36px
+                line-height: 40px
+                text-align: center
+                max-width: 471px
+                margin: 0 auto 40px
+                @include media(540)
+                    font-size: 28px
+                    line-height: 1.1
+            form
+                --item: 2
+                @include media(540)
+                    --item: 1
+                .custom-textarea
+                    position: relative
+                    .char-counter
+                        position: absolute
+                        bottom: -11px
+                        right: 5px
+                        font-size: 12px
+                        color: #666
+                    .error-message
+                        top: calc(100% + -18px) !important
+                .phone-wrap
+                    position: relative
+                    display: flex
+                    align-items: center
+                    input
+                        padding-left: 0px
+                    label
+                        font-size: var(--labelfontafter)
+                        color: var(--labelafter)
+                        top: calc(var(--labelfontafter) / -2)
+                    .country-code
+                        align-items: center
+                        gap: 5px
+                        display: flex
+                        width: 78px
+                        height: 100%
+                        justify-content: start
+                        @include media(1024)
+                            top: 50%
+                        img
+                            width: fit-content
+                            height: 16px
+                        span
+                            font-size: 16px
+                            line-height: 1.2
+                            color: #000
+                            @include media(540)
+                                line-height: 1.2
+                            
+                .submit-btn
+                    margin: 20px auto 0
+                .select-dropdown
+                    max-width: 100% !important
+                    width: 100%
+                    padding: 0px
+                    height: 40px
+                    border-radius: 5px
+                    border: none
+                    img
+                        width: 17px
+                        height: 11px
+                    .sel-display
+                        font-weight: 500
+                        font-size: 14px
+                        line-height: 1.1
+                    .sel-panel
+                        width: 100%
+                        .sel-panel-inner
+                            ul
+                                li
+                                    white-space: nowrap
+
+.contact-secC
+    line-height: 0
+    height: 536px
+    @include media(540)
+        height: 390px
+    iframe
+        height: 100%
+        width: 100%
+        object-fit: cover

@@ -1,0 +1,128 @@
+@import "tailwindcss";
+@plugin "@tailwindcss/typography";
+@import "@fancyapps/ui/dist/fancybox/fancybox.css";
+
+@theme {
+  --color-orange: #f18021;
+  --color-teal: #f36e2a;
+  --color-light-orange: #f9f1ea;
+  --color-light-teal: #d6f6f7;
+  --color-lighter-teal: #effbfc;
+
+  --color-alpha: #666666;
+  --color-beta: #f3f3f3;
+  --color-lambda: #d7d7d7;
+  --color-gamma: #dedede;
+
+  --radius-sm: 5px;
+  --radius-md: 10px;
+
+  --breakpoint-xs: 375px;
+  --breakpoint-sm: 640px;
+  --breakpoint-md: 768px;
+  --breakpoint-lg: 1024px;
+  --breakpoint-xl: 1280px;
+  --breakpoint-2xl: 1536px;
+
+  --font-poppins: var(--font-poppins);
+  --font-reddit-sans: var(--font-reddit-sans);
+}
+
+@layer base {
+  html {
+    @apply scroll-pt-[200px] scroll-smooth;
+  }
+
+  body {
+    @apply font-reddit-sans;
+  }
+
+  body.no-scroll {
+    @apply overflow-hidden lg:mr-[8px];
+  }
+
+  body::-webkit-scrollbar {
+    @apply w-[8px];
+  }
+
+  body::-webkit-scrollbar-track {
+    @apply shadow-none;
+  }
+
+  body::-webkit-scrollbar-thumb {
+    @apply bg-teal;
+  }
+
+  p,
+  li {
+    @apply text-alpha;
+  }
+
+  input:-webkit-autofill,
+  input:-webkit-autofill:hover,
+  input:-webkit-autofill:focus,
+  input:-webkit-autofill:active {
+    -webkit-transition-delay: 9999s;
+    transition-delay: 9999s;
+  }
+}
+
+@layer components {
+  ul.list-arrow,
+  ul.list-check {
+    @apply pl-6;
+  }
+
+  ul.list-arrow li {
+    @apply relative mb-2 before:absolute before:top-[4px] before:-left-7 before:h-5 before:w-5 before:bg-[url(/icon/right.svg)] before:bg-contain before:bg-no-repeat before:text-teal-500 before:content-[''];
+  }
+
+  ul.list-check li {
+    @apply relative mb-2 before:absolute before:top-[4px] before:-left-7 before:h-5 before:w-5 before:bg-[url(/icon/tick.svg)] before:bg-contain before:bg-no-repeat before:text-teal-500 before:content-[''];
+  }
+
+  .scroll::-webkit-scrollbar {
+    @apply w-[6px];
+  }
+
+  .scroll::-webkit-scrollbar-track {
+    @apply shadow-none;
+  }
+
+  .scroll::-webkit-scrollbar-thumb {
+    @apply bg-teal;
+  }
+
+  .flex-center {
+    @apply flex items-center justify-center;
+  }
+
+  .swiper-wrapper {
+    @apply items-stretch!;
+  }
+
+  .swiper-button-disabled {
+    @apply pointer-events-none opacity-50;
+  }
+
+  .swiper-navigation-icon {
+    @apply hidden;
+  }
+
+  .recentSlider .swiper-pagination-progressbar {
+    @apply top-auto! bottom-0! h-[2px]! w-[88%]!;
+  }
+
+  .recentSlider
+    .swiper-pagination-progressbar
+    .swiper-pagination-progressbar-fill {
+    @apply bg-teal!;
+  }
+
+}
+
+@layer utilities {
+  .container {
+    @apply max-xs:px-[12px] mx-auto max-w-full px-[15px] md:max-w-3xl lg:max-w-7xl lg:px-8 xl:px-12 2xl:px-14;
+  }
+}

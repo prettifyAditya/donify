@@ -1,0 +1,264 @@
+@keyframes shine {
+  from {
+    opacity: 0;
+    left: 0%;
+  }
+  50% {
+    opacity: 1;
+  }
+  to {
+    opacity: 0;
+    left: 100%;
+  }
+}
+.contact-secA {
+  margin-top: var(--headerheight);
+  padding: 60px 0 40px;
+}
+@media only screen and (max-width: 540px) {
+  .contact-secA {
+    padding: 60px 0 40px 0;
+  }
+}
+.contact-secA .flex-box {
+  display: flex;
+  justify-content: center;
+  gap: 80px;
+  background-image: url("/assets/images/contact/map-ico.png");
+  background-size: contain;
+  background-position: center;
+  align-items: center;
+  background-repeat: no-repeat;
+  width: 100%;
+  min-height: 500px;
+}
+@media only screen and (max-width: 768px) {
+  .contact-secA .flex-box {
+    gap: 30px;
+  }
+}
+@media only screen and (max-width: 540px) {
+  .contact-secA .flex-box {
+    flex-direction: column;
+    background: none;
+  }
+}
+@media only screen and (max-width: 540px) {
+  .contact-secA .flex-box .col:last-child figure {
+    max-width: 70%;
+    margin: auto;
+    height: -moz-fit-content;
+    height: fit-content;
+  }
+}
+.contact-secA .flex-box .col:last-child figure .logo-wrapper {
+  width: 100%;
+}
+.contact-secA .flex-box .col:last-child figure .logo-wrapper .circle-wrapper {
+  width: 85%;
+  height: -moz-fit-content;
+  height: fit-content;
+}
+.contact-secA .flex-box .col:first-child h1 {
+  color: var(--secondary);
+  margin-bottom: 30px;
+}
+@media only screen and (max-width: 540px) {
+  .contact-secA .flex-box .col:first-child h1 {
+    text-align: center;
+  }
+}
+.contact-secA .flex-box .col:first-child .col-flex {
+  margin-bottom: 20px;
+  display: flex;
+  gap: 20px;
+}
+.contact-secA .flex-box .col:first-child .col-flex figure {
+  height: 35px;
+  width: 35px;
+}
+.contact-secA .flex-box .col:first-child .col-flex figure img {
+  height: 100%;
+  width: 100%;
+  -o-object-fit: contain;
+     object-fit: contain;
+}
+.contact-secA .flex-box .col:first-child .col-flex p {
+  max-width: 274px;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 24px;
+  margin-bottom: 20px;
+  color: var(--black);
+}
+.contact-secA .flex-box .col:first-child .col-flex .action {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 24px;
+  color: var(--black);
+}
+
+.contact-secB {
+  height: 95vh;
+  overflow: hidden;
+  line-height: 0;
+  position: relative;
+}
+@media only screen and (max-width: 768px) {
+  .contact-secB {
+    height: 70vh;
+  }
+}
+@media only screen and (max-width: 540px) {
+  .contact-secB {
+    height: 110vh;
+  }
+}
+.contact-secB img {
+  height: 100%;
+  width: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+.contact-secB .banner-wrapper {
+  bottom: 50%;
+  transform: translateY(50%);
+}
+.contact-secB .banner-wrapper .form-sec {
+  width: 586px;
+  height: -moz-fit-content;
+  height: fit-content;
+  border-radius: 10px;
+  background: var(--white);
+  padding: 30px 50px;
+  margin-left: auto;
+}
+@media only screen and (max-width: 768px) {
+  .contact-secB .banner-wrapper .form-sec {
+    margin: auto;
+  }
+}
+@media only screen and (max-width: 540px) {
+  .contact-secB .banner-wrapper .form-sec {
+    width: 100%;
+    padding: 30px 30px;
+  }
+}
+.contact-secB .banner-wrapper .form-sec h2 {
+  font-weight: 700;
+  font-size: 36px;
+  line-height: 40px;
+  text-align: center;
+  max-width: 471px;
+  margin: 0 auto 40px;
+}
+@media only screen and (max-width: 540px) {
+  .contact-secB .banner-wrapper .form-sec h2 {
+    font-size: 28px;
+    line-height: 1.1;
+  }
+}
+.contact-secB .banner-wrapper .form-sec form {
+  --item: 2;
+}
+@media only screen and (max-width: 540px) {
+  .contact-secB .banner-wrapper .form-sec form {
+    --item: 1;
+  }
+}
+.contact-secB .banner-wrapper .form-sec form .custom-textarea {
+  position: relative;
+}
+.contact-secB .banner-wrapper .form-sec form .custom-textarea .char-counter {
+  position: absolute;
+  bottom: -11px;
+  right: 5px;
+  font-size: 12px;
+  color: #666;
+}
+.contact-secB .banner-wrapper .form-sec form .custom-textarea .error-message {
+  top: calc(100% - 18px) !important;
+}
+.contact-secB .banner-wrapper .form-sec form .phone-wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+.contact-secB .banner-wrapper .form-sec form .phone-wrap input {
+  padding-left: 0px;
+}
+.contact-secB .banner-wrapper .form-sec form .phone-wrap label {
+  font-size: var(--labelfontafter);
+  color: var(--labelafter);
+  top: calc(var(--labelfontafter) / -2);
+}
+.contact-secB .banner-wrapper .form-sec form .phone-wrap .country-code {
+  align-items: center;
+  gap: 5px;
+  display: flex;
+  width: 78px;
+  height: 100%;
+  justify-content: start;
+}
+@media only screen and (max-width: 1024px) {
+  .contact-secB .banner-wrapper .form-sec form .phone-wrap .country-code {
+    top: 50%;
+  }
+}
+.contact-secB .banner-wrapper .form-sec form .phone-wrap .country-code img {
+  width: -moz-fit-content;
+  width: fit-content;
+  height: 16px;
+}
+.contact-secB .banner-wrapper .form-sec form .phone-wrap .country-code span {
+  font-size: 16px;
+  line-height: 1.2;
+  color: #000;
+}
+@media only screen and (max-width: 540px) {
+  .contact-secB .banner-wrapper .form-sec form .phone-wrap .country-code span {
+    line-height: 1.2;
+  }
+}
+.contact-secB .banner-wrapper .form-sec form .submit-btn {
+  margin: 20px auto 0;
+}
+.contact-secB .banner-wrapper .form-sec form .select-dropdown {
+  max-width: 100% !important;
+  width: 100%;
+  padding: 0px;
+  height: 40px;
+  border-radius: 5px;
+  border: none;
+}
+.contact-secB .banner-wrapper .form-sec form .select-dropdown img {
+  width: 17px;
+  height: 11px;
+}
+.contact-secB .banner-wrapper .form-sec form .select-dropdown .sel-display {
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 1.1;
+}
+.contact-secB .banner-wrapper .form-sec form .select-dropdown .sel-panel {
+  width: 100%;
+}
+.contact-secB .banner-wrapper .form-sec form .select-dropdown .sel-panel .sel-panel-inner ul li {
+  white-space: nowrap;
+}
+
+.contact-secC {
+  line-height: 0;
+  height: 536px;
+}
+@media only screen and (max-width: 540px) {
+  .contact-secC {
+    height: 390px;
+  }
+}
+.contact-secC iframe {
+  height: 100%;
+  width: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+}/*# sourceMappingURL=ContactUs.css.map */

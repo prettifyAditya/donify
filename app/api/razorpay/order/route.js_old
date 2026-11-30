@@ -1,0 +1,24 @@
+import Razorpay from "razorpay";
+import { NextResponse } from "next/server";
+
+export async function POST(req) {
+  try {
+    const { amount, currency = "INR", receipt } = await req.json();
+    const instance = new Razorpay({
+      key_id: "rzp_live_SeWo0JG7TMMqmb",
+      key_secret: "zL8SWaSbkjqVIoZV0yFVHxyd",
+    });
+    const order = await instance.orders.create({
+      amount: Math.round(amount * 100),
+      currency,
+      receipt,
+    });
+    return NextResponse.json({ success: true, order });
+  } catch (error) {
+    console.error("Razorpay Order Error:", error);
+    return NextResponse.json(
+      { success: false, message: error.message || "Failed to create order" },
+      { status: 500 }
+    );
+  }
+}

@@ -1,0 +1,127 @@
+@keyframes shine {
+  from {
+    opacity: 0;
+    left: 0%;
+  }
+  50% {
+    opacity: 1;
+  }
+  to {
+    opacity: 0;
+    left: 100%;
+  }
+}
+.testimonails-banner {
+  margin-top: var(--headerheight);
+  background: #F8ECE6;
+  padding: 100px 0;
+  text-align: center;
+}
+@media only screen and (max-width: 540px) {
+  .testimonails-banner {
+    padding: 60px 0;
+  }
+}
+.testimonails-banner h1 {
+  font-weight: 700;
+  font-size: 48px;
+  line-height: 1.1;
+  color: var(--secondary);
+}
+.testimonails-banner h1 span {
+  color: var(--primary);
+}
+.testimonails-banner p {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.4;
+  text-align: center;
+  max-width: 380px;
+  margin: 15px auto 0;
+}
+@media only screen and (max-width: 540px) {
+  .testimonails-banner p {
+    max-width: 80%;
+  }
+}
+
+.testimonails-secA {
+  padding: 50px 0;
+  overflow: hidden;
+}
+.testimonails-secA .tab-nav {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 80px;
+  padding: 0;
+  position: relative;
+  margin-bottom: 20px;
+}
+@media only screen and (max-width: 540px) {
+  .testimonails-secA .tab-nav {
+    justify-content: center;
+    gap: 40px;
+    margin-bottom: 20px;
+  }
+}
+.testimonails-secA .tab-nav::before {
+  content: "";
+  width: 100vw;
+  height: 1px;
+  background: var(--primary);
+  position: absolute;
+  top: 20%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+.testimonails-secA .tab-nav li {
+  font-weight: 500;
+  font-size: 20px;
+  text-align: center;
+  color: var(--text);
+  transition: 0.5s ease;
+  position: relative;
+  padding: 35px 0 0;
+  cursor: pointer;
+}
+@media only screen and (max-width: 540px) {
+  .testimonails-secA .tab-nav li {
+    font-size: 18px;
+  }
+}
+.testimonails-secA .tab-nav li.active {
+  color: var(--primary);
+}
+.testimonails-secA .tab-nav li.active::before {
+  background: var(--primary);
+}
+.testimonails-secA .tab-nav li::before {
+  content: "";
+  height: 22px;
+  width: 22px;
+  border-radius: 50%;
+  border: 1px solid #F36E2A;
+  background: var(--white);
+  position: absolute;
+  top: 18%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  transition: 0.5s ease;
+}
+.testimonails-secA .testimonails-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px 20px;
+  padding: 50px 0;
+}
+@media only screen and (max-width: 1024px) {
+  .testimonails-secA .testimonails-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media only screen and (max-width: 540px) {
+  .testimonails-secA .testimonails-grid {
+    grid-template-columns: repeat(1, 1fr);
+  }
+}/*# sourceMappingURL=testimonails.css.map */

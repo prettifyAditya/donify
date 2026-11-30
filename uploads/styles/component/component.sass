@@ -1,0 +1,1097 @@
+@import '../_var'
+
+.donor-card
+    background: $white
+    border-radius: 8px
+    box-shadow: 0px 2px 8px 0px #63636333
+    display: inline-block
+    width: 100% 
+    overflow: hidden
+    height: 100%
+    &:hover
+        figure
+            img
+                scale: 1.1
+    figure
+        height: 226px
+        overflow: hidden
+        @include shine
+        img
+            height: 100%
+            width: 100%
+            object-fit: cover
+            transition: 0.5s ease
+
+    figcaption
+        padding: 20px
+        h4
+            font-weight: 600
+            color: $black
+            font-size: 20px
+        p
+            font-weight: 500
+            color: $text
+            font-size: 16px
+            height: 48px
+            @include media(540)
+                font-size: 14px
+                line-height: 1.2
+                font-weight: normal
+        .bottom-flex
+            display: flex
+            justify-content: space-between
+            margin-top: 40px
+            @include media(540)
+                flex-direction: column
+                gap: 20px
+                margin-top: 10px
+            .title
+                h6
+                    font-weight: 500
+                    font-size: 16px
+                    color: $black
+                    line-height: 1
+                    margin-bottom: 5px
+                h5
+                    font-weight: 600
+                    font-size: 20px
+                    color: $primary
+                    line-height: 1
+                    @include media(370)
+                        font-size: 16px
+            .btn
+                border-radius: 25px
+                padding: 11px 18px
+                font-weight: 600
+                font-size: 16px
+                line-height: 1
+                display: inline-block
+                color: $white
+                transition: 0.4s ease
+                position: relative
+                z-index: 1
+                &.primary-btn
+                    background: $primary
+                    border: 1px solid $primary
+                    &:hover
+                        background: transparent
+                        color: $primary
+
+.fundraisers-card
+    background: $white
+    border-radius: 8px
+    box-shadow: 0px 2px 8px 0px #63636333
+    display: inline-block
+    width: 100%
+    height: 100%
+    // height: 546px
+    overflow: hidden
+    // position: relative
+    &:hover
+        .figure
+            img
+                scale: 1.2
+        .btn
+            opacity: 1
+    .figure
+        height: 226px
+        width: 100%
+        overflow: hidden
+        display: inline-block
+        @include shine
+        img
+            height: 100%
+            width: 100%
+            object-fit: cover
+            transition: 0.5s ease
+        .category
+            position: absolute
+            top: 0
+            left: 0
+            margin: 20px
+
+            background: $white
+            padding: 9px 15px
+
+            font-weight: 500
+            font-size: 14px
+            line-height: 1
+            color: $text
+            border-radius: 25px
+
+    figcaption
+        padding: 20px
+        line-height: 0
+        position: relative
+        h4
+            color: $black
+            font-weight: 600
+            font-size: 18px
+            line-height: 1.2
+            min-height: 46px
+            display: -webkit-box
+            -webkit-line-clamp: 2
+            -webkit-box-orient: vertical
+            overflow: hidden
+            text-overflow: ellipsis
+
+        .badge-wrap
+            display: flex   
+            justify-content: space-between
+            align-items: center
+            margin-bottom: 10px
+            position: relative
+            margin-bottom: 25px
+            height: 14px
+            .verified
+                background: #459A0F
+                font-weight: 600
+                font-size: 10px
+                color: $white
+                width: 64px
+                height: 15px
+                border-radius: 25px
+
+                display: flex
+                justify-content: space-between
+                gap: 0px
+                width: 80px
+                align-items: center
+                padding-right: 10px
+                span
+                    display: inline-block
+                    background: #459A0F
+                    width: 28px
+                    height: 28px
+                    border-radius: 50px
+                    display: flex
+                    justify-content: center
+                    align-items: center
+            .tax
+                // position: absolute
+                // right: -6%
+                // top: -3px
+                background: #1AF2F2
+                font-weight: 500
+                font-size: 10px
+                border-radius: 25px
+                // border-top-left-radius: 25px
+                // border-bottom-left-radius: 25px
+                line-height: 1
+
+                padding: 6px 12px
+
+        .bottom-flex
+            display: flex
+            justify-content: space-between
+            align-items: center
+            margin-top: 20px
+            @include media(540)
+                margin-bottom: 50px
+            .donors
+                background: #FCECE4
+                border-radius: 25px
+                gap: 10px
+                padding: 10px 23px
+
+                display: flex
+                justify-content: center
+                gap: 10px
+                align-items: center
+
+                font-weight: 500
+                font-size: 13px
+            .share-icon
+                position: relative
+                line-height: 1
+                img
+                    cursor: pointer
+                .social-icons
+                    position: absolute
+                    bottom: 100%
+                    right: -8px
+                    background: #fff
+                    border-radius: 8px
+                    box-shadow: 0 2px 8px rgba(0, 0, 0, .15)
+                    margin-bottom: 8px
+                    padding: 9px 2px
+                    border: 1px solid #eee
+                    display: flex
+                    flex-direction: column
+                    gap: 9px
+                    opacity: 0
+                    scale: 0
+                    transition: 0.4s ease
+                    &.open
+                        opacity: 1
+                        scale: 1
+                    .share-social-item
+                        border-radius: 50%
+                        width: 35px
+                        height: 35px
+                        display: flex
+                        justify-content: center
+                        align-items: center
+        .meta
+            display: flex
+            justify-content: space-between
+            margin: 25px 0 
+            @include media(540)
+                margin: 10px 0 15px 0
+            span
+                font-weight: 500
+                font-size: 13px
+                line-height: 16px
+                color: $text
+            span:last-child
+                img
+                    width: 25px
+                    height: 14px
+        .funding
+            display: flex
+            justify-content: space-between
+            margin: 20px 0 
+            h5
+                font-weight: 600
+                color: $primary
+                font-size: 18px
+                line-height: 18px
+                @include media(540)
+                    font-size: 15px
+            p
+                font-weight: 400
+                font-size: 12px
+                line-height: 18px
+                color: $text
+        .progress-bar
+            background: #D9D9D9
+            width: 100%
+            height: 7
+            border-radius: 25px
+            overflow: hidden
+            .progress-fill
+                height: 100%
+                background: #459A0F
+                transition: 1s ease
+        .btn
+            text-align: center
+            position: absolute
+            bottom: 7%
+            opacity: 0
+            width: 80%
+            @include media(540)
+                width: 75%
+            @include media(540)
+                opacity: 1
+            &:hover
+                background: $white
+            @include media(540)
+                width: 89%
+                position: absolute
+                left: 50%
+                bottom: 4%
+                transform: translateX(-50%)
+
+.admin-fundraisers-card
+    background: $white
+    border-radius: 8px
+    box-shadow: 0px 2px 8px 0px #63636333
+    display: inline-block
+    width: 100%
+    // height: 546px
+    overflow: hidden
+    // position: relative
+    &:hover
+        .figure
+            img
+                scale: 1.2
+        .btn
+            opacity: 1
+    .figure
+        height: 226px
+        width: 100%
+        overflow: hidden
+        display: inline-block
+        @include shine
+        img
+            height: 100%
+            width: 100%
+            object-fit: cover
+            transition: 0.5s ease
+        .category
+            position: absolute
+            top: 0
+            left: 0
+            margin: 20px
+
+            background: $white
+            padding: 9px 15px
+
+            font-weight: 500
+            font-size: 14px
+            line-height: 1
+            color: $text
+            border-radius: 25px
+
+    figcaption
+        padding: 20px
+        line-height: 0
+        position: relative
+        h4
+            color: $black
+            font-weight: 600
+            font-size: 18px
+            line-height: 1.2
+
+            display: -webkit-box
+            -webkit-line-clamp: 2
+            -webkit-box-orient: vertical
+            overflow: hidden
+            text-overflow: ellipsis
+
+        .badge-wrap
+            display: flex   
+            justify-content: space-between
+            align-items: center
+            margin-bottom: 10px
+            position: relative
+            margin-bottom: 25px
+            height: 14px
+            .verified
+                background: #459A0F
+                font-weight: 600
+                font-size: 10px
+                color: $white
+                width: 64px
+                height: 15px
+                border-radius: 25px
+
+                display: flex
+                justify-content: space-between
+                gap: 0px
+                width: 80px
+                align-items: center
+                padding-right: 10px
+                span
+                    display: inline-block
+                    background: #459A0F
+                    width: 28px
+                    height: 28px
+                    border-radius: 50px
+                    display: flex
+                    justify-content: center
+                    align-items: center
+            .tax
+                // position: absolute
+                // right: -6%
+                // top: -3px
+                background: #1AF2F2
+                font-weight: 500
+                font-size: 10px
+                border-radius: 25px
+                // border-top-left-radius: 25px
+                // border-bottom-left-radius: 25px
+                line-height: 1
+
+                padding: 6px 12px
+
+        .bottom-flex
+            display: flex
+            justify-content: space-between
+            align-items: center
+            margin-top: 20px
+            .donors
+                background: #FCECE4
+                border-radius: 25px
+                gap: 10px
+                padding: 10px 23px
+
+                display: flex
+                justify-content: center
+                gap: 10px
+                align-items: center
+
+                font-weight: 500
+                font-size: 13px
+            .share-icon
+                position: relative
+                line-height: 1
+                img
+                    cursor: pointer
+                .social-icons
+                    position: absolute
+                    bottom: 100%
+                    right: -8px
+                    background: #fff
+                    border-radius: 8px
+                    box-shadow: 0 2px 8px rgba(0, 0, 0, .15)
+                    margin-bottom: 8px
+                    padding: 9px 2px
+                    border: 1px solid #eee
+                    display: flex
+                    flex-direction: column
+                    gap: 9px
+                    opacity: 0
+                    scale: 0
+                    transition: 0.4s ease
+                    &.open
+                        opacity: 1
+                        scale: 1
+                    .share-social-item
+                        border-radius: 50%
+                        width: 35px
+                        height: 35px
+                        display: flex
+                        justify-content: center
+                        align-items: center
+        .meta
+            display: flex
+            justify-content: space-between
+            margin: 25px 0 
+            @include media(540)
+                margin: 10px 0 15px 0
+            span
+                font-weight: 500
+                font-size: 13px
+                line-height: 16px
+                color: $text
+            span:last-child
+                img
+                    width: 25px
+                    height: 14px
+        .funding
+            display: flex
+            justify-content: space-between
+            margin: 20px 0 10px 0
+            h5
+                font-weight: 600
+                color: $primary
+                font-size: 16px
+                line-height: 18px
+            p
+                font-weight: 400
+                font-size: 12px
+                line-height: 18px
+                color: $text
+        .received-funding
+            h5
+                color: #459A0F
+        .progress-bar
+            background: #D9D9D9
+            width: 100%
+            height: 7
+            border-radius: 25px
+            overflow: hidden
+            .progress-fill
+                height: 100%
+                background: #459A0F
+                transition: 1s ease
+        .raised-progress-bar
+            .progress-fill
+                background: $primary
+
+        .btn
+            width: 90%
+            text-align: center
+            position: absolute
+            bottom: 7%
+            opacity: 0
+            width: 80%
+            &:hover
+                background: $white
+
+.ngo-card
+    box-shadow: 0px 2px 8px 0px #63636333
+    border-radius: 8px
+    position: relative
+    height: 100%
+    .top   
+        border-bottom: 1px solid #E4E4E4
+        padding: 30px
+        display: flex
+        justify-content: center
+        figure
+            width: 97px
+            height: 97px
+            border-radius: 5px
+            line-height: 0
+            img
+                height: 100%
+                width: 100%
+                object-fit: contain
+    figcaption
+        padding: 30px 30px 70px 30px
+        @include media(540) 
+            padding: 30px 20px 70px 20px
+        .ngo-card__header
+            display: flex
+            align-items: center
+            gap: 6px
+            margin-bottom: 6px
+            h4
+                font-size: 18px
+                font-weight: 600
+                color: $black
+                margin: 0
+        .ngo-card__verified
+            display: flex
+            align-items: center
+        .ngo-card__location
+            display: flex
+            align-items: center
+            gap: 4px
+            span:last-child
+                font-weight: 500
+                font-size: 14px
+                line-height: 16px
+                color: $text
+        .flex-box
+            display: flex
+            gap: 24px
+            margin: 25px 0
+            justify-content: space-between
+            .center-line
+                height: 52px
+                border: 1px solid #EAEAEA
+
+            .col
+                display: flex
+                flex-direction: column
+                gap: 2px
+                p
+                    font-weight: 400
+                    font-size: 16px
+                    line-height: 16px
+                    color: $text
+                    margin-bottom: 6px
+                span
+                    font-weight: 500
+                    color: $black
+                    font-size: 16px
+        .btn-group
+            display: flex
+            justify-content: space-between
+            align-items: center
+
+            position: absolute
+            width: 90%
+            left: 50%
+            bottom: 7%
+            transform: translateX(-50%)
+            a
+                flex: 0 1 48%
+                text-align: center
+                @include media(360)
+                    font-size: 14px
+
+.ngo-home-card
+    background: $white
+    border-radius: 10px
+    overflow: hidden
+    // height: 194px
+    padding: 30px 20px
+    display: inline-block
+    width: 100%
+    height: 100%
+    @include media(540)
+        padding: 20px 10px 20px
+    figure
+        width: 88px
+        height: 88px
+        margin: 0 auto 20px
+        img
+            height: 100%
+            width: 100%
+            object-fit: contain
+    figcaption
+        h4
+            font-weight: 500
+            line-height: 1.1
+            font-size: 16px
+            color: $text
+            text-align: center
+
+.ngo-testimonials-card
+    background: $white
+    width: 100%
+    height: 362px
+    border-radius: 8.77px
+    overflow: hidden
+    padding: 20px 30px
+    @include media(540)
+        height: 400px
+    .top    
+        display: flex
+        justify-content: space-between
+        margin-bottom: 20px
+        figure
+            width: 77px
+            height: 77px
+            border-radius: 8.77px
+            border: 0.88px solid #E5E5E5
+            padding: 8px
+            img
+                height: 100%
+                width: 100%
+                object-fit: contain
+        .qoma
+            width: 58.75654602050781px
+            height: 44.06740951538086px
+            img
+                height: 100%
+                width: 100%
+                object-fit: contain
+    .desc
+        height: 149px
+        overflow-y: auto
+        @include scrollbar()
+        padding-right: 15px
+        p
+            font-weight: 400
+            font-size: 16px
+            color: #666666
+            line-height: 1.3
+    .bottom
+        position: absolute
+        bottom: 0
+        left: 0
+        margin: 0 0 30px 30px
+        h4
+            font-weight: 500
+            font-size: 17.52px
+            color: $black
+        .flex
+            display: flex
+            align-items: center
+            gap: 5px
+            margin-top: 3px
+            p
+                font-weight: 500
+                color: #666666
+                font-size: 14px
+                // margin-bottom: 6px
+            figure
+                width: 17px
+                height: 17px
+                img
+                    height: 100%
+                    width: 100%
+                    object-fit: contain
+
+
+.testimonials-card
+    background: #F5F5F5
+    border-radius: 25px
+    overflow: hidden
+    padding: 20px
+    position: relative
+    .qoma
+        height: 55px
+        width: 55px
+        position: absolute
+        top: 20px 
+        left: 20px
+        img
+            height: 100%
+            width: 100%
+            object-fit: contain
+    figure
+        width: 70px
+        height: 70px
+        border-radius: 50%
+        line-height: 0
+        margin: 0 auto 30px
+        img
+            height: 100%
+            width: 100%
+            object-fit: contain
+    p
+        font-weight: 400
+        font-size: 14px
+        line-height: 1.3
+        text-align: center
+        max-width: 308px
+        margin: auto
+    .bot
+        margin-top: 30px
+        h4
+            font-weight: 700
+            font-size: 16px
+            line-height: 1.1
+            text-align: center
+            margin-bottom: 5px
+        p
+            font-weight: 400
+            font-size: 14px
+            line-height: 1.1
+
+
+.partners-card
+    border: 1px solid #CFCFCF
+    position: relative
+    overflow: hidden
+    background: linear-gradient(180deg, #FFFFFF 0%, #F7E3D8 100%)
+    // height: 423px
+    border-radius: 15px
+    padding: 30px
+    display: flex
+    justify-content: space-between
+    flex-direction: column
+    gap: 60px
+    height: 100%
+    @include media(540)
+        gap: 20px
+        padding: 20px
+    .col:first-child
+        .qoma
+            width: 43px
+            height: 43px
+            margin: 0 0 10px 0 
+            img
+                height: 100%
+                width: 100%
+                object-fit: contain
+        .desc
+            font-weight: 400
+            font-size: 16px
+            line-height: 1.3
+            color: $text
+            @include media(540)
+                font-size: 14px
+    .col:last-child
+        gap: 20px
+        display: flex
+        align-items: center
+        padding-top: 40px
+        position: relative
+        &::before
+            content: ""
+            position: absolute
+            height: 5px 
+            background: $primary
+            width: 155px
+            top: 0
+            left: 0
+
+        figure
+            width: 64px
+            height: 64px
+            border-radius: 50%
+            overflow: hidden
+            display: flex
+            justify-content: center
+            align-items: center
+            font-size: 26px
+            font-weight: 600
+            background: $secondary
+            color: #fff
+            text-transform: uppercase
+            @include media(540)
+                width: 43px
+                height: 43px
+                font-size: 16px
+            img
+                height: 100%
+                width: 100%
+                object-fit: cover
+        figcaption
+            flex: 1
+            h4
+                font-weight: 600
+                font-size: 16px
+                color: $black
+                line-height: 1.4
+            p
+                font-weight: 400
+                font-size: 14px
+                color: $black
+                line-height: 1.3
+            
+
+.journey-Card
+    height: 340px
+    @include media(540)
+        height: 240px
+    figure
+        width: 100%
+        height: 100%
+        position: relative
+        border-radius: 14px
+        overflow: hidden
+        line-height: 0
+        &::before
+            content: ""
+            position: absolute
+            inset: 0
+            width: 100%
+            height: 100%
+            background: linear-gradient(180deg, rgba(0, 0, 0, 0) 30%, rgba(0, 0, 0, 0.85) 100%)
+            border-radius: 14px
+            overflow: hidden
+            z-index: 1
+            pointer-events: none
+        img
+            height: 100%
+            width: 100%
+            object-fit: cover
+            display: block
+        figcaption
+            position: absolute
+            bottom: 0
+            left: 0
+            right: 0
+            width: 100%
+            z-index: 2
+            padding: 24px 30px
+            display: flex
+            justify-content: flex-start
+            align-items: center
+            gap: 20px
+            line-height: normal
+            @include media(540)
+                padding: 16px 20px
+                gap: 14px
+            h3
+                color: $white
+                font-weight: 600
+                font-size: 20px
+                line-height: 1.3
+                @include media(540)
+                    font-size: 16px
+                    font-weight: normal
+                    line-height: 1.2
+
+.blogs-card
+    background: $white
+    border-radius: 8px
+    overflow: hidden
+    box-shadow: 0px 2px 8px 0px #63636333
+    display: inline-block
+    &:hover
+        img
+            scale: 1.2
+    figure
+        height: 254px
+        overflow: hidden
+        line-height: 0
+        @include shine
+        img
+            height: 100%
+            width: 100%
+            object-fit:  cover
+            transition: 0.5s ease
+    figcaption
+        padding: 20px
+        h4
+            font-weight: 600
+            color: $black
+            font-size: 18px
+            line-height: 1.3
+            margin-bottom: 30px 
+            display: -webkit-box
+            -webkit-line-clamp: 2
+            -webkit-box-orient: vertical
+            overflow: hidden
+            text-overflow: ellipsis
+
+
+.swiper-group
+    position: relative
+
+.swiper-wrapper
+    align-items: stretch !important
+    padding: 10px 0 
+    .swiper-slide
+        height: auto !important
+
+.swiper-nav
+    display: flex
+    align-items: center
+    justify-content: space-between
+    gap: 20px
+    position: relative
+    top: 9%
+    width: fit-content
+    flex-direction: row
+
+    max-width: 1320px
+    width: 100%
+    margin: 0 auto
+    user-select: none
+    pointer-events: none
+
+    @include media(1024)
+        width: 35%
+    @include media(991) 
+        top: 6%
+        width: 40%
+    @include media(540)
+        display: none
+    &.center-full-full
+        position: absolute
+        top: 50%
+        left: 50%
+        transform: translate(-50%,-50%)
+        width: 104%
+        z-index: 2
+    button
+        width: 40px
+        height: 40px
+        border-radius: 50%
+        border: 1px solid $white
+        transition: 0.4s ease
+        user-select: all
+        pointer-events: all
+        &.swiper-button-disabled
+            opacity: 0.5
+            cursor: no-drop
+        svg
+            vertical-align: middle
+            width: 15px
+            height: 15px
+            path
+                fill: $white
+        &:hover
+            background: $white
+            svg
+                path
+                    fill: $black
+        &.white-btn
+            background: $white
+            svg
+                path
+                    fill: $black
+        &.white-btn-secondary-border
+            background: $white
+            border: 1px solid $secondary
+            svg
+                path
+                    fill: $black
+
+.accordian-wrapper
+    background: $white
+    border-radius: 10px
+    width: 100%
+    border: 1px solid #D2D2D2
+    margin-bottom: 20px
+    cursor: pointer
+    position: relative
+    transition: 0.5s ease
+    @include media(768)
+        margin-bottom: 10px
+    &::before
+        content: ""
+        position: absolute
+        top: 35px
+        right: 24px
+        width: 16px
+        height: 2px
+        border-radius: 2px
+        background: #00000066
+        z-index: 1
+    &::after
+        content: ""
+        position: absolute
+        top: 35px
+        right: 24px
+        width: 16px
+        height: 2px
+        border-radius: 2px
+        background: #00000066
+        z-index: 1
+        transform: rotate(90deg)
+        transition: 0.4s ease
+    &.open
+        &::before
+            background: $black
+        &::after
+            transform: rotate(0deg)
+            background: $black
+        .title
+            margin-bottom: 10px
+            h4
+                color: $black
+                padding: 24px 24px 10px 24px
+    .title
+        display: flex
+        justify-content: space-between
+        transition: 0.4s ease
+        width: 100%
+        h4
+            font-weight: 600
+            font-size: 18px
+            line-height: 24px
+            color: #00000066
+            padding: 24px
+            transition: 0.4s ease
+            @include media(540)
+                max-width: 95%
+    .description
+        .content
+            padding: 0px 24px 24px 24px
+            max-width: 85%
+            @include media(540)
+                max-width: 100%
+            *
+                padding: 0
+                max-width: 100%
+            p
+                &:not(:last-child)
+                    margin-bottom: 15px
+                @include media(540)
+                    font-size: 14px
+                    line-height: 1.5
+            ul
+                margin-bottom: 20px
+                padding-left: 18px
+                @include media(675)
+                    padding-left: 10px
+                li
+                    position: relative
+                    padding-left: 28px
+                    font-size: 16px
+                    line-height: 1.3
+                    font-weight: 400
+                    @include media(675)
+                        padding-left: 20px
+                    &:not(:last-child)
+                        margin-bottom: 8px
+                    &::before
+                        content: ''
+                        position: absolute
+                        top: 6px
+                        left: 0
+                        width: 8px
+                        aspect-ratio: 1
+                        border-radius: 50%
+                        background: var(--primary)
+                        @include media(520)
+                            width: 6px
+        p
+            padding: 0px 24px 24px 24px
+            font-weight: 400
+            font-size: 16px
+            line-height: 1.3
+            max-width: 85%
+            @include media(540)
+                max-width: 100%
+                font-size: 14px
+                line-height: 1.5
+    figure
+        height: 429px
+        border-radius: 10px
+        overflow: hidden
+        line-height: 0
+        margin: 0 24px 24px 24px
+        @include media(1024)
+            height: fit-content
+            width: 70%
+        @include media(768)
+            width: 100%
+        @include media(540)
+            margin: 0 20px 20px 20px
+            width: 80%
+        img
+            height: 100%
+            width: 100%
+            object-fit: cover

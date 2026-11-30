@@ -1,0 +1,34 @@
+@import '../_var'
+
+.blogs-banner
+    margin-top: var(--headerheight)
+    background: #F8ECE6
+    padding: 100px 0
+    text-align: center
+    @include media(540)
+        padding: 60px 0
+    h1
+        font-weight: 700
+        font-size: 48px
+        line-height: 1.3
+        color: $secondary
+    p
+        font-weight: 400
+        font-size: 16px
+        line-height: 1.2
+        text-align: center
+        max-width: 337px
+        margin: 15px auto 0
+        @include media(540)
+            max-width: 80%
+
+.blog-listing-grid
+    display: grid
+    grid-template-columns: repeat(3, 1fr)
+    gap: 30px 20px
+    padding: 50px 0
+    @include media(1024)
+        grid-template-columns: repeat(2, 1fr)
+    @include media(540)
+        grid-template-columns: repeat(1, 1fr)
+

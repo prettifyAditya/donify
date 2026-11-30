@@ -1,0 +1,323 @@
+@import '../_var'
+
+.about-banner
+    margin-top: var(--headerheight)
+    background: #F8ECE6
+    padding: 60px 0
+    text-align: center
+    @include media(540)
+        padding: 60px 0 40px 0
+    .flex-box
+        display: flex
+        justify-content: center
+        gap: 50px
+        align-items: center
+        @include media(768)
+            flex-direction: column
+            text-align: center
+        @include media(540)
+            gap: 30px
+        .col:first-child
+            text-align: left
+            @include media(768)
+                text-align: center
+            h2
+                font-weight: 700
+                font-size: 36px
+                margin-bottom: 30px
+                color: $secondary
+                span
+                    color: $primary
+            h1
+                font-weight: 700
+                color: $secondary
+                font-size: 36px
+                max-width: 490px
+                @include media(540)
+                    font-size: 24px
+                    max-width: 85%
+                    margin: auto
+                span
+                    color: $primary
+            a
+                margin-top: 60px
+                @include media(768)
+                    margin-top: 30px
+
+        .col:last-child
+            @include media(1024)
+                width: 100%
+                height: fit-content
+            figure
+                width: 546px
+                height: 362px
+                border-radius: 10px
+                overflow: hidden
+                @include media(1024)
+                    width: 100%
+                    height: fit-content
+                img
+                    height: 100%
+                    width: 100%
+                    object-fit: cover
+
+.about-secA
+    padding: 50px 0 
+    .flex-box
+        display: flex
+        align-items: center
+        justify-content: center
+        gap: 100px
+        @include media(768)
+            flex-direction: column-reverse
+        @include media(540)
+            gap: 40px
+        .col:first-child
+            @include media(768)
+                width: 100%
+            figure
+                width: 362px
+                height: 360px
+                @include media(768)
+                    width: 50%
+                    height: fit-content
+                    line-height: 0
+                    margin: auto
+                @include media(540)
+                    width: 90%
+                img 
+                    height: 100%
+                    width: 100%
+                    object-fit: contain
+        .col:last-child
+            @include media(768)
+                text-align: center
+            max-width: 473px
+            h2
+                font-weight: 600
+                font-size: 24px
+                line-height: 1.2
+                margin-bottom: 20px
+                color: $black
+            p
+                font-weight: 400
+                font-size: 16px
+                line-height: 1.3
+                color: #666666
+                text-align: justify
+                @include media(540)
+                    text-align: center
+
+.about-secB
+    .banner
+        position: relative
+        height: calc( 100vh - 96px )
+        overflow: hidden
+        @include media(768)
+            height: calc( 60vh - 96px )
+        @include media(540)
+            height: 60vh
+        @include media(370)
+            height: 70vh
+        &::before
+            content: ""
+            position: absolute
+            inset: 0
+            width: 100%
+            height: 100%
+            background: linear-gradient(-90deg, #0000 47.23%, #000000b3 85.07%)
+            @include media(540)
+                background: linear-gradient(-90deg, #0000 -42.77%, #000000b3 27.07%)
+        img 
+            height: 100%
+            width: 100%
+            object-fit: cover
+            @include media(540)
+                object-position: -290px
+        .banner-wrapper
+            bottom: 25%
+            .tab-nav
+                display: flex
+                align-items: center
+                margin-bottom: 50px
+                gap: 70px
+                @include media(540)
+                    gap: 40px
+                    justify-content: center
+                li
+                    font-weight: 700
+                    font-size: 36px
+                    line-height: 40px
+                    color: #FFFFFF66
+                    position: relative
+                    transition: 0.5s ease
+                    cursor: pointer
+                    &.active
+                        color: $white
+                        &::before
+                            width: 100%
+                    &::before
+                        content: ""
+                        position: absolute
+                        bottom: -10px
+                        left: 0
+                        width: 0%
+                        height: 1px
+                        background: $white
+                        transition: 0.5s ease
+            .tab-nav-content
+                height: 120px
+                .tabs
+                    max-width: 425px
+                    @include media(540)
+                        max-width: 92%
+                        margin: auto
+                        text-align: center
+                    p
+                        color: #FFFFFFB2
+
+
+.about-secC
+    padding: 50px 0
+    h2
+        text-align: center
+        margin-bottom: 30px
+        @include media(540)
+            margin-bottom: 15px
+    .swiper-group
+        position: relative
+        .custom-pagination
+            position: absolute
+            width: 100%
+            top: 50% !important
+            @include media(540)
+                position: absolute
+                bottom: -10% !important
+                width: 100%
+                top: auto !important
+        .swiper-pagination
+            display: none
+            @include media(540)
+                display: block
+
+.our-values-card
+    border: 1px solid #DBDBDB
+    border-radius: 10px
+    // height: 332px
+    padding: 30px
+    background: $white
+    transition: 0.4s ease
+    height: 100%
+    @include media(540)
+        padding: 20px
+    &:hover
+        background: linear-gradient(180deg, #FFFFFF 0%, #F8ECE6 100%)
+    figure
+        height: 70px
+        width: 70px
+        margin: 20px auto 30px
+        img
+            height: 100%
+            width: 100%
+            object-fit: contain
+    figcaption
+        h3
+            font-weight: 700
+            font-size: 20px
+            color: $black
+            text-align: center
+            margin-bottom: 7px
+        p
+            font-weight: 400
+            font-size: 16px
+            text-align: center
+            color: $text
+
+.about-secD
+    padding: 50px 0 
+    background: #F1F1F1
+    position: relative
+    overflow: hidden
+    .vector-img
+        z-index: 0
+        width: 444px
+        height: 224px
+        position: absolute
+        bottom: 2%
+        right: -7%
+        img
+            height: 100%
+            width: 100%
+            object-fit: contain
+    .flex-box.three-col
+        display: flex
+        justify-content: space-between
+        align-items: center
+        gap: 40px
+        position: relative
+        z-index: 1
+        @include media(1024)
+            gap: 20px
+        @include media(768)
+            flex-direction: column
+        .img-col
+            flex: 0 0 auto
+            @include media(540)
+                width: 100%
+            figure
+                width: fit-content  
+                margin: auto
+                height: fit-content
+                border-radius: 10px
+                @include media(540)
+                    width: 100%
+                img
+                    border-radius: inherit
+                    width: 100%
+                    height: 100%
+                    object-fit: cover
+                @include media(540)
+                    height: fit-content
+                    line-height: 0
+            .director-name
+                font-weight: 600
+                color: var(--black)
+                font-size: 20px
+                line-height: 26px
+                text-align: center
+                padding: 10px 0 0 0 
+        .msg-col
+            flex: 1 1 auto
+            text-align: center
+            h2
+                font-weight: 400
+                font-size: 24px
+                color: $primary
+                margin-bottom: 30px
+                text-transform: uppercase
+            .desc
+                margin: 0 auto 30px
+                max-width: 100%
+                height: 350px
+                overflow-y: auto
+                padding-right: 20px
+                &::-webkit-scrollbar
+                    width: 6px
+                &::-webkit-scrollbar-track
+                    background: #f1f1f1
+                    border-radius: 10px
+                &::-webkit-scrollbar-thumb
+                    background: #d4d4d4
+                    border-radius: 10px
+                &::-webkit-scrollbar-thumb:hover
+                    background: #b0b0b0
+                p
+                    font-weight: normal
+                    font-size: 14px
+                    line-height: 1.5
+                    color: $secondary
+                    text-align: justify
+                    strong
+                        font-weight: 600
+                    &:not(:last-child)
+                        margin-bottom: 15px
